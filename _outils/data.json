@@ -6224,10 +6224,184 @@ null
 "6"
 ]
 ],
-"recettes": [],
-"recettesPour": [],
-"semaine": "",
-"aFaire": true
+"recettes": [
+{
+"origine": "Grand classique de la cuisine familiale française",
+"titre": "Potage poireaux-pommes de terre",
+"intro": "La soupe de tous les soirs d'hiver : deux poireaux, quelques pommes de terre Bintje bien farineuses, et un potage doux et onctueux prêt en une demi-heure.",
+"prep": "10 min",
+"cuisson": "20 min",
+"pers": "4",
+"niveau": "Très facile",
+"ingredients": [
+[
+"2",
+"poireaux",
+"Poireaux"
+],
+[
+"500 g",
+"de pommes de terre Bintje",
+"Pdt Bintje"
+],
+[
+"1",
+"échalote",
+"Échalote"
+],
+[
+"30 g",
+"de beurre",
+null
+],
+[
+"1,2 l",
+"de bouillon de légumes",
+null
+],
+[
+"10 cl",
+"de crème fraîche",
+null
+],
+[
+"",
+"Sel, poivre",
+null
+]
+],
+"etapes": [
+"Coupez les racines et le haut du vert des poireaux, fendez-les en deux et rincez-les bien sous l'eau pour retirer la terre, puis émincez-les. Épluchez les pommes de terre et coupez-les en cubes. Ciselez l'échalote.",
+"Faites fondre le beurre dans une cocotte et faites suer les poireaux et l'échalote 5 minutes à feu doux, sans coloration.",
+"Ajoutez les pommes de terre, couvrez avec le bouillon, portez à ébullition et laissez cuire 15 minutes à couvert, jusqu'à ce que les pommes de terre s'écrasent facilement.",
+"Mixez finement, ajoutez la crème, salez, poivrez et servez bien chaud."
+],
+"conseil": "Choisissez des poireaux bien droits, au blanc ferme et aux feuilles d'un vert franc, sans jaunissement. Ils se gardent une semaine dans le bac à légumes, enveloppés dans un torchon humide."
+},
+{
+"origine": "Grand classique de la cuisine française",
+"titre": "Navarin d'agneau aux légumes d'hiver",
+"intro": "Un ragoût d'agneau mijoté doucement avec carottes, navet et pommes de terre : le plat du dimanche qui embaume la maison pendant qu'il cuit.",
+"prep": "25 min",
+"cuisson": "1 h 45",
+"pers": "4",
+"niveau": "Moyen",
+"ingredients": [
+[
+"1 kg",
+"d'épaule d'agneau en morceaux",
+null
+],
+[
+"4",
+"carottes",
+"Carotte"
+],
+[
+"1",
+"navet",
+"Navet"
+],
+[
+"600 g",
+"de pommes de terre Bintje",
+"Pdt Bintje"
+],
+[
+"3",
+"échalotes",
+"Échalote"
+],
+[
+"2 feuilles",
+"de laurier",
+"Lauriet"
+],
+[
+"1 c. à soupe",
+"de farine",
+null
+],
+[
+"1 c. à soupe",
+"de concentré de tomate",
+null
+],
+[
+"50 cl",
+"de bouillon",
+null
+],
+[
+"",
+"Huile, sel, poivre",
+null
+]
+],
+"etapes": [
+"Dans une cocotte, faites dorer les morceaux d'agneau dans un filet d'huile sur toutes les faces, en plusieurs fois. Ajoutez les échalotes émincées et laissez-les fondre 3 minutes.",
+"Saupoudrez de farine, mélangez 1 minute, puis ajoutez le concentré de tomate, le bouillon et le laurier. Salez, poivrez, couvrez et laissez mijoter 1 heure à feu doux.",
+"Pendant ce temps, épluchez les carottes et le navet et coupez-les en gros tronçons ; épluchez les pommes de terre et coupez-les en morceaux.",
+"Ajoutez les carottes et le navet dans la cocotte, laissez cuire 15 minutes, puis ajoutez les pommes de terre et poursuivez 30 minutes, jusqu'à ce que tout soit fondant. Retirez le laurier et servez bien chaud."
+],
+"conseil": "Prenez un navet lourd et bien lisse, à la peau fine : il sera tendre et peu fibreux. Retirez les fanes en rentrant et gardez-le une semaine dans le bac à légumes, comme les carottes."
+}
+],
+"recettesPour": [
+[
+"Avocat",
+"1"
+],
+[
+"Clémentine portugal",
+"500g"
+],
+[
+"Orange jus",
+"1kg"
+],
+[
+"Banane",
+"4 pièces"
+],
+[
+"Pomme fuji",
+"1kg"
+],
+[
+"Butternut (pièce)",
+"1"
+],
+[
+"Panais",
+"400 g"
+],
+[
+"Pdt Bintje",
+"1,500 kg"
+],
+[
+"Carotte",
+"500g"
+],
+[
+"Poireaux",
+"2 pièces"
+],
+[
+"Navet",
+"1 pièce"
+],
+[
+"Échalote",
+"4 pièces"
+],
+[
+"Œufs plein air",
+"6"
+]
+],
+"semaine": "du 29 novembre au 5 décembre"
 },
 {
 "id": "panier-bananes",
