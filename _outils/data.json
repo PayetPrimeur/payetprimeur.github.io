@@ -4929,13 +4929,13 @@ null
 "saison": "Toute l'année",
 "photo": null,
 "recette": {
-"origine": "Grand classique de la cuisine française",
-"titre": "Petits pois et laitue à la française",
-"intro": "Les petits pois mijotés avec de la laitue et des oignons : une recette de grand-mère toute en douceur.",
+"origine": "Spécialité du Sud-Ouest",
+"titre": "Salade landaise",
+"intro": "La grande salade des Landes, généreuse et croquante : une laitue bien fraîche garnie de gésiers confits tièdes et de magret séché.",
 "prep": "15 min",
-"cuisson": "25 min",
+"cuisson": "5 min",
 "pers": "4",
-"niveau": "Facile",
+"niveau": "Très facile",
 "ingredients": [
 [
 "1",
@@ -4943,28 +4943,38 @@ null
 "Salade laitue"
 ],
 [
-"600 g",
-"de petits pois (surgelés)",
+"300 g",
+"de gésiers de canard confits",
 null
 ],
 [
-"12",
-"oignons grelots",
-"Oignon grelot"
+"100 g",
+"de magret de canard séché en tranches",
+null
 ],
 [
-"50 g",
-"de beurre",
-null
+"200 g",
+"de tomates cerises",
+"Tomate cerise"
+],
+[
+"1",
+"échalote",
+"Échalote"
 ],
 [
 "1 c. à café",
-"de sucre",
+"de moutarde",
 null
 ],
 [
-"10 cl",
-"d'eau",
+"2 c. à soupe",
+"de vinaigre de vin",
+null
+],
+[
+"4 c. à soupe",
+"d'huile",
 null
 ],
 [
@@ -4974,20 +4984,20 @@ null
 ]
 ],
 "etapes": [
-"Lavez la laitue et coupez-la en lanières. Épluchez les oignons grelots.",
-"Faites fondre le beurre dans une cocotte et faites revenir les oignons 5 min.",
-"Ajoutez les petits pois, la laitue, le sucre, l'eau, du sel et du poivre.",
-"Couvrez et laissez cuire 20 min à feu doux."
+"Lavez et essorez soigneusement la laitue, puis déchirez les feuilles à la main. Coupez les tomates cerises en deux et ciselez finement l'échalote.",
+"Préparez la vinaigrette dans le saladier : mélangez la moutarde, le vinaigre, du sel et du poivre, puis ajoutez l'huile et l'échalote.",
+"Égouttez les gésiers de leur graisse, coupez-les en lamelles et faites-les dorer 5 min à la poêle sans matière grasse.",
+"Mélangez la laitue avec la vinaigrette, répartissez dans les assiettes, puis disposez les tomates, les tranches de magret et les gésiers bien chauds. Servez aussitôt."
 ],
-"conseil": "Choisissez une laitue au cœur bien formé et aux feuilles sans traces brunes. Elle se garde 3 à 4 jours au frigo dans un linge humide."
+"conseil": "Prenez une laitue au cœur ferme et aux feuilles bien vertes, sans bords bruns. Elle se garde 3 à 4 jours au frigo, enveloppée dans un linge humide, et s'assaisonne au dernier moment pour rester croquante."
 },
 "historique": [
 "Potage Choisy",
 "Laitues braisées",
 "Salade à la crème",
-"Petits pois et laitue à la française"
-],
-"aRevoir": true
+"Petits pois et laitue à la française",
+"Salade landaise"
+]
 },
 "blette": {
 "nom": "Blette",
@@ -6161,11 +6171,12 @@ null
 },
 "orange-cara-cara": {
 "nom": "Orange Cara Cara",
-"saison": "",
+"saison": "Décembre à mars",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "La Cara Cara est cueillie mûre : un agrume ne mûrit plus après la récolte. Choisissez-la lourde dans la main, à la peau orange vif, fine et légèrement brillante, ferme sans être dure. Sa chair rose saumon, très peu acide et sucrée, est à son meilleur au cœur de l'hiver.",
+"conservation": "Elle se garde une petite semaine à température ambiante, dans une corbeille à l'abri du soleil. Au bac à légumes du réfrigérateur, elle tient 2 à 3 semaines ; sortez-la un peu avant de la manger pour retrouver tout son parfum."
 }
 },
 "paniers": [
