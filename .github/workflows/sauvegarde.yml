@@ -8,7 +8,7 @@ on:
   schedule:
     # deux horaires UTC pour tomber à 22 h à Paris en hiver (UTC+1) comme en été (UTC+2) ;
     # le script ne garde que celui qui tombe à 22 h, heure de Paris
-    - cron: "2 20,21 * * 2,4,5,6"
+    - cron: "2 20,21 * * *"
   workflow_dispatch:
     inputs:
       forcer:
@@ -50,12 +50,14 @@ jobs:
           set -euo pipefail
           HEURE=$(TZ=Europe/Paris date +%H)
           JOUR=$(TZ=Europe/Paris date +%u)   # 1 = lundi … 7 = dimanche
+          BASE="https://stock-romain-default-rtdb.europe-west1.firebasedatabase.app"
           if [ "${FORCER:-false}" != "true" ]; then
-            case "$JOUR" in 2|4|5|6) ;; *) echo "Pas de sauvegarde ce soir."; exit 0;; esac
             if [ "$HEURE" != "22" ]; then echo "Heure de Paris : $HEURE h, l'autre déclenchement s'en charge."; exit 0; fi
+            # tous les soirs à 22 h : les dons entre boutiques de la journée s'effacent
+            curl -sSf -X DELETE "$BASE/entrop.json$FB_AUTH" > /dev/null && echo "Dons entre boutiques remis à zéro."
+            case "$JOUR" in 2|4|5|6) ;; *) echo "Pas de sauvegarde ce soir."; exit 0;; esac
           fi
           DATE=$(TZ=Europe/Paris date +%Y-%m-%d)
-          BASE="https://stock-romain-default-rtdb.europe-west1.firebasedatabase.app"
           curl -sSf --retry 3 "$BASE/stocks.json$FB_AUTH" -o stocks.json
           python3 - "$DATE" <<'EOF'
           import json, sys, datetime
