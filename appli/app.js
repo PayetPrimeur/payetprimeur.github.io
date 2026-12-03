@@ -10,7 +10,7 @@ if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 const auth = firebase.auth();
 let role = null; // "admin" ou "equipe", lu dans acces/<uid> (modifiable seulement depuis la console Firebase)
-const APP_V = "202611271950";
+const APP_V = "202612031957";
 // mise à jour automatique : si une version plus récente est en ligne, on recharge une fois
 (function checkVersion() {
   const run = () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => {
@@ -43,8 +43,8 @@ const CAT_LABEL = { "Fruit": "Fruits", "Légume": "Légumes", "Aromate": "Aromat
 const TYPES = [["Retrait libre", "Libre"], ["Panier", "Panier"], ["Panier Garni", "Panier garni"], ["Plateau", "Plateau"]];
 const PRIX = ["10€", "20€"];
 
-let data = { products: [], stocks: {}, reservations: {}, paniers: {}, pensebetes: {}, sauvegardes: {} };
-let view = "stock", curSite = "st-selve", curCat = "Tout", query = "";
+let data = { products: [], stocks: {}, entrop: {}, reservations: {}, paniers: {}, pensebetes: {}, sauvegardes: {} };
+let view = "stock", curSite = "st-selve", curCat = "Tout", query = "", stockMode = "besoin";
 let selDate = isoDay(new Date()), monthStart = monthOf(new Date());
 let showAllBackups = false, newCat = "Fruit";
 
@@ -72,7 +72,7 @@ function toast(t) {
 
 /* ---------- données ---------- */
 // chaque partie de la base est écoutée séparément ; les sauvegardes ne sont chargées qu'à l'ouverture de l'admin
-const NODES = ["products", "stocks", "reservations", "paniers", "categories", "pensebetes"], loaded = {};
+const NODES = ["products", "stocks", "entrop", "reservations", "paniers", "categories", "pensebetes"], loaded = {};
 function startData() { NODES.forEach(k => db.ref(k).on("value", snap => {
   const v = snap.val();
   if (k === "products") {
@@ -100,6 +100,7 @@ function watchBackups() {
 
 /* ---------- navigation ---------- */
 function go(v) {
+  if (v === "stock" && view !== "stock") stockMode = "besoin"; // on revient toujours sur « Besoins »
   view = v;
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("active", el.id === "view-" + v));
   document.querySelectorAll(".nav button").forEach(b => { if (b.dataset.go === v) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
@@ -110,8 +111,44 @@ function go(v) {
 function renderAll() { if (view === "stock") renderStock(); if (view === "agenda") renderAgenda(); if (view === "admin") renderAdmin(); }
 
 /* ---------- stock ---------- */
+/* ---------- échanges entre boutiques ----------
+   entrop/<produit>/<boutique> = ce qu'une boutique a en trop (même unité que les stocks nécessaires).
+   Échange proposé = min(en trop chez l'une, besoin chez l'autre). « Fait » retire la quantité des deux côtés. */
+const ABR = { "st-selve": "S.S", "villenave": "V.O" };
+const autre = site => site === "st-selve" ? "villenave" : "st-selve";
+const tropOf = (n, site) => (data.entrop[n] && data.entrop[n][site]) || 0;
+function echanges() {
+  const l = [];
+  Object.keys(data.entrop || {}).forEach(n => ["st-selve", "villenave"].forEach(de => {
+    const q = Math.min(tropOf(n, de), stockOf(n, autre(de)));
+    if (q > 0) l.push({ n, de, vers: autre(de), q });
+  }));
+  return l.sort((a, b) => a.n.localeCompare(b.n, "fr"));
+}
+const echangeVers = (n, site) => echanges().filter(e => e.n === n && e.vers === site).reduce((x, e) => x + e.q, 0);
+function echangeFait(n, de) {
+  const vers = autre(de), q = Math.min(tropOf(n, de), stockOf(n, vers)); if (!q) return;
+  const s = Object.assign({ "st-selve": 0, "villenave": 0 }, data.stocks[n] || {}); s[vers] = Math.max(0, s[vers] - q);
+  const t = Object.assign({ "st-selve": 0, "villenave": 0 }, data.entrop[n] || {}); t[de] = Math.max(0, t[de] - q);
+  data.stocks[n] = s; data.entrop[n] = t;
+  db.ref("stocks/" + n).set(s); db.ref("entrop/" + n).set(t);
+  toast(`${n} : ${q} de ${ABR[de]} vers ${ABR[vers]}, c'est noté`);
+}
+function echangesHtml() {
+  const l = echanges(); if (!l.length) return "";
+  return `<section class="ech" aria-label="Échanges entre boutiques"><h2>Échanges entre boutiques <span>${l.length}</span></h2>` + l.map(e =>
+    `<div class="ech-item"><div><b>${esc(e.n)}</b><small>${ABR[e.de]} → ${ABR[e.vers]} · ${e.q}</small></div>
+      <button type="button" class="ech-ok" data-ech="${esc(e.n)}" data-de="${e.de}" aria-label="Échange fait : ${e.q} ${esc(e.n)} de ${ABR[e.de]} vers ${ABR[e.vers]}">${icon.check} Fait</button></div>`).join("") + `</section>`;
+}
+
 function renderStock() {
   document.querySelectorAll("#site-seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.site === curSite));
+  const trop = stockMode === "trop", oth = autre(curSite), nTrop = data.products.filter(p => tropOf(p.n, curSite) > 0).length;
+  $("mode-seg").innerHTML = `<button type="button" data-mode="besoin" aria-pressed="${!trop}">Besoins</button>
+    <button type="button" data-mode="trop" class="m-trop" aria-pressed="${trop}">En trop${nTrop ? ` <span>${nTrop}</span>` : ""}</button>`;
+  $("view-stock").classList.toggle("mode-trop", trop);
+  $("mode-hint").hidden = !trop;
+  $("mode-hint").textContent = `Notez ce que vous avez en trop ce soir à ${SITES[curSite]}.`;
   const present = CATS.filter(c => data.products.some(p => p.c === c));
   $("cat-chips").innerHTML = [`<button type="button" class="chip c-tout" data-cat="Tout" aria-pressed="${curCat === "Tout"}">Tout</button>`]
     .concat(present.map(c => `<button type="button" class="chip c-${catClass(c)}" data-cat="${esc(c)}" aria-pressed="${curCat === c}">${esc(CAT_LABEL[c] || c)}</button>`)).join("");
@@ -121,23 +158,25 @@ function renderStock() {
     if (curCat !== "Tout" && curCat !== c) continue;
     const items = data.products.filter(p => p.c === c && (!q || p.n.toLowerCase().includes(q)));
     if (!items.length) continue;
-    const besoin = items.filter(p => stockOf(p.n, curSite) > 0).length;
-    html += `<div class="sec-head"><h2 class="t-${catClass(c)}">${esc(CAT_LABEL[c] || c)}</h2><span>${besoin} à prévoir sur ${items.length}</span></div>`;
+    const besoin = items.filter(p => (trop ? tropOf : stockOf)(p.n, curSite) > 0).length;
+    html += `<div class="sec-head"><h2 class="t-${catClass(c)}">${esc(CAT_LABEL[c] || c)}</h2><span>${besoin} ${trop ? "en trop" : "à prévoir"} sur ${items.length}</span></div>`;
     html += items.map(p => {
-      const qn = stockOf(p.n, curSite);
-      return `<div class="item"><div class="item-name"><b>${esc(p.n)}</b></div>
+      const qn = (trop ? tropOf : stockOf)(p.n, curSite), bO = stockOf(p.n, oth), tO = tropOf(p.n, oth), vient = trop ? 0 : echangeVers(p.n, curSite);
+      const info = [bO ? `${ABR[oth]} a besoin de ${bO}` : "", vient ? `${vient} viendr${vient > 1 ? "ont" : "a"} de ${ABR[oth]}` : !trop && tO ? `${ABR[oth]} en a ${tO} en trop` : ""].filter(Boolean);
+      return `<div class="item"><div class="item-name"><b>${esc(p.n)}</b>${info.length ? `<small class="autre">${esc(info.join(" · "))}</small>` : ""}</div>
         <div class="stepper"><button type="button" data-step="-1" data-n="${esc(p.n)}" aria-label="Retirer un ${esc(p.n)}">${icon.minus}</button>
         <output aria-live="polite">${qn}</output>
         <button type="button" class="plus" data-step="1" data-n="${esc(p.n)}" aria-label="Ajouter un ${esc(p.n)}">${icon.plus}</button></div></div>`;
     }).join("");
   }
-  $("stock-list").innerHTML = html || `<p class="empty">${q ? "Aucun produit ne correspond à la recherche." : "Aucun produit."}</p>`;
+  $("stock-list").innerHTML = (html ? echangesHtml() : "") + html || `<p class="empty">${q ? "Aucun produit ne correspond à la recherche." : "Aucun produit."}</p>`;
 }
 function updQty(n, v) {
-  const s = Object.assign({ "st-selve": 0, "villenave": 0 }, data.stocks[n] || {});
+  const node = stockMode === "trop" ? "entrop" : "stocks";
+  const s = Object.assign({ "st-selve": 0, "villenave": 0 }, data[node][n] || {});
   s[curSite] = Math.max(0, (s[curSite] || 0) + v);
-  data.stocks[n] = s;
-  db.ref("stocks/" + n).set(s);
+  data[node][n] = s;
+  db.ref(node + "/" + n).set(s);
   renderStock();
 }
 
@@ -519,7 +558,9 @@ function generatePDF(stocks, titre, fichier, cleSauvegarde) {
   const cat = Object.fromEntries(data.products.map(p => [p.n, p.c]));
   const q = (s, k) => { const v = Number(s && s[k]); return isFinite(v) && v > 0 ? v : 0; };
   const groups = {};
-  Object.entries(stocks).forEach(([n, s]) => { const a = q(s, "st-selve"), b = q(s, "villenave"); if (a || b) (groups[cat[n] || "Autre"] = groups[cat[n] || "Autre"] || []).push([n, a, b]); });
+  // stocks actuels : ce qui vient de l'autre boutique n'est pas à commander
+  const ech = cleSauvegarde ? [] : echanges(), viens = (n, site) => ech.filter(e => e.n === n && e.vers === site).reduce((x, e) => x + e.q, 0);
+  Object.entries(stocks).forEach(([n, s]) => { const a = q(s, "st-selve"), b = q(s, "villenave"); if (a || b) (groups[cat[n] || "Autre"] = groups[cat[n] || "Autre"] || []).push([n, a, b, viens(n, "st-selve"), viens(n, "villenave")]); });
   const order = CATS.concat(Object.keys(groups).filter(c => !CATS.includes(c)));
   const nb = Object.values(groups).reduce((x, g) => x + g.length, 0);
   doc.setFont("helvetica", "normal"); doc.setFontSize(9.5); doc.setTextColor(60);
@@ -539,6 +580,19 @@ function generatePDF(stocks, titre, fichier, cleSauvegarde) {
     });
     y = doc.lastAutoTable.finalY + 6;
   }
+  if (ech.length) {
+    doc.autoTable({
+      startY: y, margin: { left: M, right: M, top: 16, bottom: 18 }, showHead: "everyPage", theme: "plain", rowPageBreak: "avoid",
+      head: [[{ content: "ÉCHANGES ENTRE BOUTIQUES", colSpan: 3, styles: { fillColor: [17, 17, 17], textColor: 255, fontStyle: "bold", fontSize: 12, halign: "left", cellPadding: { top: 2.2, bottom: 2.2, left: 3, right: 2 } } },
+              { content: "FAIT", styles: { fillColor: [17, 17, 17], textColor: 255, fontSize: 8.5, halign: "center", valign: "middle" } }]],
+      body: ech.map(e => [e.n, `${ABR[e.de]} vers ${ABR[e.vers]}`, e.q, ""]),
+      bodyStyles: { fillColor: [255, 255, 255], fontSize: 11, textColor: [17, 17, 17], halign: "center", valign: "middle", cellPadding: { top: 2.1, bottom: 2.1, left: 2, right: 2 }, lineWidth: { bottom: 0.2 }, lineColor: [190, 190, 190] },
+      alternateRowStyles: { fillColor: [241, 241, 241] },
+      columnStyles: { 0: { halign: "left", fontStyle: "bold", cellWidth: W * 0.46 }, 1: { cellWidth: W * 0.27 }, 2: { cellWidth: W * 0.135, fontStyle: "bold", fontSize: 12.5 }, 3: { cellWidth: W * 0.135 } },
+      didDrawCell: d => { if (d.section === "body" && d.column.index === 3) { const s = 3.6; doc.setDrawColor(17); doc.setLineWidth(0.35); doc.rect(d.cell.x + (d.cell.width - s) / 2, d.cell.y + (d.cell.height - s) / 2, s, s); } }
+    });
+    y = doc.lastAutoTable.finalY + 6;
+  }
   order.filter(c => groups[c]).forEach(c => {
     const rows = groups[c].sort((a, b) => a[0].localeCompare(b[0], "fr"));
     const label = (CAT_LABEL[c] || c).toUpperCase();
@@ -549,7 +603,10 @@ function generatePDF(stocks, titre, fichier, cleSauvegarde) {
          { content: `${rows.length} produit${rows.length > 1 ? "s" : ""}`, colSpan: 2, styles: { fillColor: [17, 17, 17], textColor: 255, fontSize: 8.5, halign: "right", valign: "middle", cellPadding: { right: 3 } } }],
         ["PRODUIT", "ST SELVE", "VILLENAVE", "TOTAL", "FAIT"]
       ],
-      body: rows.map(([n, a, b]) => [n, a || "–", b || "–", a + b, ""]),
+      body: rows.map(([n, a, b, va, vb]) => {
+        const ca = Math.max(0, a - va), cb = Math.max(0, b - vb), cel = (x, v, o) => !x ? "–" : v ? `${x - v || "–"}\n+${v} de ${ABR[o]}` : x;
+        return [n, cel(a, va, "villenave"), cel(b, vb, "st-selve"), ca + cb, ""];
+      }),
       headStyles: { fillColor: [255, 255, 255], fontSize: 7.5, textColor: [70, 70, 70], fontStyle: "bold", halign: "center", lineWidth: { bottom: 0.4 }, lineColor: [17, 17, 17] },
       bodyStyles: { fillColor: [255, 255, 255], fontSize: 11, textColor: [17, 17, 17], halign: "center", valign: "middle", cellPadding: { top: 2.1, bottom: 2.1, left: 2, right: 2 }, lineWidth: { bottom: 0.2 }, lineColor: [190, 190, 190] },
       alternateRowStyles: { fillColor: [241, 241, 241] },
@@ -622,6 +679,8 @@ document.addEventListener("click", e => {
   else if (ds.site) { curSite = ds.site; renderStock(); }
   else if (ds.cat) { curCat = ds.cat; renderStock(); }
   else if (ds.step) updQty(ds.n, +ds.step);
+  else if (ds.mode) { stockMode = ds.mode; renderStock(); }
+  else if (ds.ech) echangeFait(ds.ech, ds.de);
   else if (ds.day) { selDate = ds.day; renderAgenda(); }
   else if (ds.done) { const r = data.reservations[ds.done]; db.ref("reservations/" + ds.done).update({ done: !(r && r.done) }); }
   else if (ds.edit) orderSheet(ds.edit);
