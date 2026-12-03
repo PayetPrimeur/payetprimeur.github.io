@@ -10,7 +10,7 @@ if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 const auth = firebase.auth();
 let role = null; // "admin" ou "equipe", lu dans acces/<uid> (modifiable seulement depuis la console Firebase)
-const APP_V = "202612032017";
+const APP_V = "202612032021";
 // mise à jour automatique : si une version plus récente est en ligne, on recharge une fois
 (function checkVersion() {
   const run = () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => {
@@ -140,7 +140,14 @@ function echangesHtml() {
       <button type="button" class="ech-ok" data-ech="${esc(e.n)}" data-de="${e.de}" aria-label="Échange fait : ${e.q} ${esc(e.n)} de ${ABR[e.de]} vers ${ABR[e.vers]}">${icon.check} Fait</button></div>`).join("") + `</section>`;
 }
 
+// en-tête des stocks : le titre défile, la boutique et les catégories restent collées en haut
+function fixerEntete() {
+  const h = document.querySelector("#view-stock .top"), seg = $("site-seg"); if (!h || !seg || !h.offsetParent) return;
+  h.style.top = -Math.max(0, Math.round(seg.getBoundingClientRect().top - h.getBoundingClientRect().top - 10)) + "px";
+}
+window.addEventListener("resize", fixerEntete);
 function renderStock() {
+  requestAnimationFrame(fixerEntete);
   document.querySelectorAll("#site-seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.site === curSite));
   const oth = autre(curSite);
   const present = CATS.filter(c => data.products.some(p => p.c === c));
@@ -693,7 +700,7 @@ document.addEventListener("click", e => {
   const ds = t.dataset;
   if (ds.go) go(ds.go);
   else if (ds.site) { curSite = ds.site; renderStock(); }
-  else if (ds.cat) { curCat = ds.cat; renderStock(); }
+  else if (ds.cat) { curCat = ds.cat; renderStock(); window.scrollTo(0, 0); }
   else if (ds.step) updQty(ds.n, +ds.step);
   else if (ds.don) donSheet(ds.don);
   else if (ds.ech) echangeFait(ds.ech, ds.de);

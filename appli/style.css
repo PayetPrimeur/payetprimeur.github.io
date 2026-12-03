@@ -182,7 +182,8 @@ body.is-admin .admin-only { display: grid; gap: 10px; }
 .cat-row .eq-btn.part { border-style: solid; border-color: #e0a100; color: #7a5200; background: #fdf3dc; }
 /* iPhone : pas de zoom automatique sur les champs (il zoome sous 16 px) ni de débordement en largeur */
 input, select, textarea { font-size: max(16px, 1em); }
-html, body { max-width: 100%; overflow-x: hidden; }
+/* « clip » et pas « hidden » : hidden empêche l'en-tête de rester collé en haut (iPhone) */
+html, body { max-width: 100%; overflow-x: clip; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* grande taille de texte : les libellés passent à la ligne au lieu d'être coupés */
 .nav button { white-space: normal; line-height: 1.1; text-align: center; }
