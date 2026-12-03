@@ -116,6 +116,18 @@
           ".validate": false
         }
       }
+    },
+    "entrop": {
+      ".read": "auth != null && root.child('acces').child(auth.uid).exists()",
+      ".write": "auth != null && root.child('acces').child(auth.uid).exists()",
+      "$produit": {
+        "st-selve": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 9999"
+        },
+        "villenave": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 9999"
+        }
+      }
     }
   }
 }
