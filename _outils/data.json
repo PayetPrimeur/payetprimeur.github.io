@@ -548,6 +548,13 @@
 "actif": true
 },
 {
+"n": "Kalbach truffe",
+"c": "Épicerie",
+"id": "kalbach-truffe",
+"page": null,
+"actif": true
+},
+{
 "n": "Kiwi jaune",
 "c": "Fruit",
 "id": "kiwi-jaune",
@@ -849,6 +856,20 @@
 "actif": true
 },
 {
+"n": "Pomme Belle Rose",
+"c": "Fruit",
+"id": "pomme-belle-rose",
+"page": "pomme-belle-rose",
+"actif": true
+},
+{
+"n": "Pomme Canada",
+"c": "Fruit",
+"id": "pomme-canada",
+"page": "pomme-canada",
+"actif": true
+},
+{
 "n": "Pomme chantecler",
 "c": "Fruit",
 "id": "pomme",
@@ -950,6 +971,13 @@
 "n": "Rosette",
 "c": "Épicerie",
 "id": "rosette",
+"page": null,
+"actif": true
+},
+{
+"n": "Sac poubelle 60L",
+"c": "Épicerie",
+"id": "sac-poubelle-60l",
 "page": null,
 "actif": true
 },
@@ -6177,6 +6205,22 @@ null
 "type": "fruit",
 "maturite": "La Cara Cara est cueillie mûre : un agrume ne mûrit plus après la récolte. Choisissez-la lourde dans la main, à la peau orange vif, fine et légèrement brillante, ferme sans être dure. Sa chair rose saumon, très peu acide et sucrée, est à son meilleur au cœur de l'hiver.",
 "conservation": "Elle se garde une petite semaine à température ambiante, dans une corbeille à l'abri du soleil. Au bac à légumes du réfrigérateur, elle tient 2 à 3 semaines ; sortez-la un peu avant de la manger pour retrouver tout son parfum."
+},
+"pomme-belle-rose": {
+"nom": "Pomme Belle Rose",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
+},
+"pomme-canada": {
+"nom": "Pomme Canada",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
 }
 },
 "paniers": [
