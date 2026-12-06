@@ -6208,19 +6208,21 @@ null
 },
 "pomme-belle-rose": {
 "nom": "Pomme Belle Rose",
-"saison": "",
+"saison": "D'octobre à mars",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "Une Belle Rose bien mûre a une peau lisse et brillante, largement colorée de rose sur un fond jaune clair, sans reste de vert près de la queue. Elle doit être bien ferme et lourde dans la main, et dégager un léger parfum sucré. Une peau qui se ride ou une chair qui cède sous le doigt signale un fruit trop avancé.",
+"conservation": "Elle se garde une semaine dans une corbeille à l'air libre, loin des bananes qui la font mûrir plus vite. Au bas du réfrigérateur, dans le bac à légumes, elle reste croquante 3 à 4 semaines. Sortez-la une demi-heure avant de la croquer pour profiter de tout son parfum."
 },
 "pomme-canada": {
 "nom": "Pomme Canada",
-"saison": "",
+"saison": "D'octobre à mars",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "La Reine des reinettes du Canada est prête quand sa peau rugueuse, gris-bronze ou vert-jaune, prend une teinte dorée et qu'elle sent bon la pomme. Elle doit rester ferme sous le doigt : quelques petites taches ou une peau un peu mate sont normales pour cette variété. Plus elle se patine en cave, plus sa chair devient sucrée et fondante tout en gardant son acidité.",
+"conservation": "C'est une pomme de garde : dans un endroit frais, sombre et aéré (cave, cellier), posée sans se toucher, elle tient plusieurs semaines. Au réfrigérateur, dans le bac à légumes, comptez 3 à 4 semaines. Écartez les fruits abîmés, qui feraient pourrir les autres."
 }
 },
 "paniers": [
