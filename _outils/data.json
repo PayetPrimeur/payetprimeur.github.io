@@ -114,13 +114,6 @@
 "actif": false
 },
 {
-"n": "Brie à la truffe",
-"c": "Épicerie",
-"id": "brie-a-la-truffe",
-"page": null,
-"actif": true
-},
-{
 "n": "Brocoli",
 "c": "Légume",
 "id": "brocoli",
@@ -576,10 +569,10 @@
 "actif": true
 },
 {
-"n": "Lauriet",
-"c": "Aromate",
-"id": "lauriet",
-"page": "lauriet",
+"n": "Litchis",
+"c": "Fruit",
+"id": "litchis",
+"page": "litchis",
 "actif": true
 },
 {
@@ -1252,7 +1245,8 @@ null
 "Poulet aux quarante gousses d'ail",
 "Aïoli",
 "Soupe à l'ail (aïgo boulido)"
-]
+],
+"aRevoir": true
 },
 "aubergine": {
 "nom": "Aubergine",
@@ -1586,7 +1580,8 @@ null
 "Minestrone",
 "Velouté de céleri branche",
 "Soupe de lentilles au céleri branche"
-]
+],
+"aRevoir": true
 },
 "champignon": {
 "nom": "Champignon à farcir",
@@ -1725,7 +1720,8 @@ null
 "Garbure",
 "Soupe au chou",
 "Chou vert braisé aux saucisses"
-]
+],
+"aRevoir": true
 },
 "chou-chinois": {
 "nom": "Chou chinois",
@@ -2128,7 +2124,8 @@ null
 "Entrecôte à la bordelaise",
 "Sauce béarnaise",
 "Échalotes confites au vin rouge"
-]
+],
+"aRevoir": true
 },
 "endive": {
 "nom": "Endive",
@@ -3889,7 +3886,8 @@ null
 "Soupe au chou",
 "Gratin de chou blanc",
 "Choucroute maison de chou blanc braisé"
-]
+],
+"aRevoir": true
 },
 "courgette-espagne": {
 "nom": "Courgette",
@@ -4630,7 +4628,8 @@ null
 "Parsemez de fleur de sel, poivrez et servez avec l'ail confit à écraser."
 ],
 "conseil": "Les mitrailles sont de toutes petites pommes de terre à peau fine qu'on cuit entières. Gardez-les dans le noir et au frais, et consommez-les en une à deux semaines."
-}
+},
+"aRevoir": true
 },
 "poivron-vert": {
 "nom": "Poivron vert",
@@ -6223,6 +6222,14 @@ null
 "type": "fruit",
 "maturite": "La Reine des reinettes du Canada est prête quand sa peau rugueuse, gris-bronze ou vert-jaune, prend une teinte dorée et qu'elle sent bon la pomme. Elle doit rester ferme sous le doigt : quelques petites taches ou une peau un peu mate sont normales pour cette variété. Plus elle se patine en cave, plus sa chair devient sucrée et fondante tout en gardant son acidité.",
 "conservation": "C'est une pomme de garde : dans un endroit frais, sombre et aéré (cave, cellier), posée sans se toucher, elle tient plusieurs semaines. Au réfrigérateur, dans le bac à légumes, comptez 3 à 4 semaines. Écartez les fruits abîmés, qui feraient pourrir les autres."
+},
+"litchis": {
+"nom": "Litchis",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
 }
 },
 "paniers": [
