@@ -282,10 +282,10 @@
 "actif": true
 },
 {
-"n": "Clémentine corse 6kg",
+"n": "Clémentine corse 12kg",
 "c": "Fruit",
-"id": "clementine-corse-6kg",
-"page": "clementine-corse-6kg",
+"id": "clementine-corse-12kg",
+"page": "clementine-corse-12kg",
 "actif": true
 },
 {
@@ -751,6 +751,13 @@
 "actif": true
 },
 {
+"n": "Pdt celtiane",
+"c": "Légume",
+"id": "pdt-celtiane",
+"page": "pdt-celtiane",
+"actif": true
+},
+{
 "n": "Pdt chérie 2kg",
 "c": "Légume",
 "id": "pomme-de-terre",
@@ -1014,6 +1021,13 @@
 "c": "Légume",
 "id": "tomate-ronde",
 "page": "tomate-ronde",
+"actif": true
+},
+{
+"n": "Oignon grelot",
+"c": "Légume",
+"id": "oignon-grelot",
+"page": "oignon-grelot",
 "actif": true
 }
 ],
@@ -4230,7 +4244,8 @@ null
 "Bœuf bourguignon",
 "Petits pois à la française",
 "Blanquette de veau à l'ancienne"
-]
+],
+"aRevoir": true
 },
 "oignon-roscoff": {
 "nom": "Oignon de Roscoff",
@@ -6221,6 +6236,21 @@ null
 "type": "fruit",
 "maturite": "Un litchi mûr a une écorce rose à rouge vif, légèrement souple sous le doigt, sans zones brunes ni sèches. Il doit être lourd dans la main et dégager un parfum de rose quand on le porte au nez. Une écorce qui craque ou noircit signale un fruit qui commence à sécher.",
 "conservation": "À température ambiante, les litchis se gardent 2 à 3 jours. Au frigo, dans un sac ou une boîte pour qu'ils ne se dessèchent pas, ils tiennent 5 à 7 jours. Épluchez-les juste avant de les manger, la chair s'oxyde vite à l'air."
+},
+"clementine-corse-12kg": {
+"nom": "Clémentine corse 12kg",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
+},
+"pdt-celtiane": {
+"nom": "Pdt celtiane",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true
 }
 },
 "paniers": [
