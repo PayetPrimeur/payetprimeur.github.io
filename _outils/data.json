@@ -1183,47 +1183,47 @@
 "saison": "Récolté l'été, se garde tout l'hiver",
 "photo": null,
 "recette": {
-"origine": "Spécialité provençale",
-"titre": "Soupe à l'ail (aïgo boulido)",
-"intro": "La fameuse « eau bouillie » provençale : une soupe toute simple, parfumée à l'ail et à la sauge, qu'on verse sur du pain grillé.",
-"prep": "10 min",
-"cuisson": "20 min",
-"pers": "4",
-"niveau": "Très facile",
+"origine": "Grand classique de la cuisine française",
+"titre": "Gigot d'agneau rôti à l'ail",
+"intro": "Le gigot du dimanche, piqué de gousses d'ail et rôti avec des gousses en chemise qui deviennent fondantes et sucrées.",
+"prep": "20 min",
+"cuisson": "1 h 15",
+"pers": "6",
+"niveau": "Facile",
 "ingredients": [
+[
+"1 (2 kg)",
+"gigot d'agneau",
+null
+],
 [
 "1 tête",
 "d'ail violet",
 "Ail violet"
 ],
 [
-"1,2 L",
-"d'eau",
+"3 brins",
+"de thym",
 null
 ],
 [
-"4 feuilles",
-"de sauge",
+"1 brin",
+"de romarin",
 null
 ],
 [
-"1 feuille",
-"de laurier",
-"Lauriet"
+"40 g",
+"de beurre",
+null
 ],
 [
-"2",
-"jaunes d'œufs",
-"Œufs plein air"
-],
-[
-"3 c. à soupe",
+"2 c. à soupe",
 "d'huile d'olive",
 null
 ],
 [
-"8 tranches",
-"de pain de campagne",
+"15 cl",
+"d'eau chaude",
 null
 ],
 [
@@ -1233,20 +1233,20 @@ null
 ]
 ],
 "etapes": [
-"Épluchez les gousses d'ail et écrasez-les légèrement.",
-"Portez l'eau à ébullition avec l'ail, la sauge, le laurier et 1 cuillère d'huile, salez et laissez frémir 15 min.",
-"Faites griller les tranches de pain et arrosez-les du reste d'huile d'olive.",
-"Hors du feu, retirez les herbes, versez un peu de bouillon sur les jaunes battus puis reversez dans la casserole sans faire bouillir. Servez sur le pain grillé."
+"Sortez le gigot du frigo 1 h avant. Préchauffez le four à 210 °C. Épluchez 4 gousses d'ail, coupez-les en deux et piquez-les dans la viande à l'aide d'un petit couteau ; gardez les autres gousses avec leur peau.",
+"Posez le gigot dans un plat, frottez-le d'huile, parsemez de noisettes de beurre, de thym et de romarin, salez et poivrez. Disposez les gousses en chemise tout autour.",
+"Enfournez 15 min à 210 °C, puis baissez à 180 °C et poursuivez 50 min à 1 h (environ 15 min par 500 g pour une viande rosée), en arrosant régulièrement avec le jus.",
+"Sortez le gigot, couvrez-le d'aluminium et laissez-le reposer 15 min. Déglacez le plat avec l'eau chaude en grattant les sucs, puis servez le jus et les gousses confites à écraser sur la viande."
 ],
-"conseil": "Choisissez des têtes d'ail bien fermes et lourdes, sans germe vert. Gardez-les au sec, à l'abri de la lumière, jamais au frigo."
+"conseil": "L'ail violet se reconnaît à ses tuniques veinées de pourpre. Prenez des têtes bien fermes et lourdes, et gardez-les au sec dans un endroit aéré : elles tiennent plusieurs mois."
 },
 "historique": [
 "Tourin à l'ail",
 "Poulet aux quarante gousses d'ail",
 "Aïoli",
-"Soupe à l'ail (aïgo boulido)"
-],
-"aRevoir": true
+"Soupe à l'ail (aïgo boulido)",
+"Gigot d'agneau rôti à l'ail"
+]
 },
 "aubergine": {
 "nom": "Aubergine",
@@ -1518,47 +1518,42 @@ null
 "saison": "D'août à décembre",
 "photo": null,
 "recette": {
-"origine": "Classique de la cuisine italienne",
-"titre": "Soupe de lentilles au céleri branche",
-"intro": "Une soupe rustique et nourrissante où le céleri apporte sa fraîcheur et son parfum.",
-"prep": "15 min",
+"origine": "Classique de la cuisine familiale française",
+"titre": "Céleri branche gratiné à la béchamel",
+"intro": "Les branches de céleri, d'abord cuites à l'eau puis nappées de béchamel et gratinées : un accompagnement tout doux pour une viande blanche.",
+"prep": "20 min",
 "cuisson": "40 min",
 "pers": "4",
 "niveau": "Facile",
 "ingredients": [
 [
-"4 branches",
-"de céleri",
+"1 pied",
+"de céleri branche",
 "Celerie branche"
 ],
 [
-"250 g",
-"de lentilles vertes",
+"40 g",
+"de beurre",
 null
 ],
 [
-"1",
-"oignon jaune",
-"Oignon jaune"
+"40 g",
+"de farine",
+null
 ],
 [
-"2",
-"carottes",
-"Carotte"
+"50 cl",
+"de lait",
+null
 ],
 [
-"2 gousses",
-"d'ail",
-"Ail violet"
+"80 g",
+"de fromage râpé (comté ou emmental)",
+null
 ],
 [
-"1 feuille",
-"de laurier",
-"Lauriet"
-],
-[
-"1,5 L",
-"de bouillon",
+"1 pincée",
+"de muscade",
 null
 ],
 [
@@ -1568,20 +1563,20 @@ null
 ]
 ],
 "etapes": [
-"Coupez le céleri, les carottes et l'oignon en petits dés.",
-"Faites-les revenir 5 min dans un filet d'huile avec l'ail haché.",
-"Ajoutez les lentilles rincées, le laurier et le bouillon, et laissez cuire 35 à 40 min.",
-"Salez en fin de cuisson, poivrez et servez avec un filet d'huile d'olive."
+"Effilez les branches de céleri et coupez-les en tronçons de 5 cm. Faites-les cuire 15 min dans l'eau bouillante salée, puis égouttez-les bien.",
+"Préparez la béchamel : faites fondre le beurre, ajoutez la farine et remuez 1 min, puis versez le lait petit à petit en fouettant. Laissez épaissir 5 min, salez, poivrez et ajoutez la muscade.",
+"Préchauffez le four à 200 °C. Disposez le céleri dans un plat beurré, nappez de béchamel et parsemez de fromage râpé.",
+"Enfournez 20 min, jusqu'à ce que le dessus soit bien doré."
 ],
-"conseil": "Un bon céleri branche a des côtes bien droites et cassantes, et des feuilles vertes. Il se garde une semaine au frigo, enveloppé d'un linge humide."
+"conseil": "Choisissez un céleri aux branches droites, cassantes et bien vertes, avec des feuilles fraîches. Au frigo, enveloppé dans un torchon humide, il garde son croquant une bonne semaine."
 },
 "historique": [
 "Céleri branche braisé",
 "Minestrone",
 "Velouté de céleri branche",
-"Soupe de lentilles au céleri branche"
-],
-"aRevoir": true
+"Soupe de lentilles au céleri branche",
+"Céleri branche gratiné à la béchamel"
+]
 },
 "champignon": {
 "nom": "Champignon à farcir",
@@ -1657,47 +1652,37 @@ null
 "saison": "D'octobre à mars",
 "photo": null,
 "recette": {
-"origine": "Spécialité alsacienne",
-"titre": "Chou vert braisé aux saucisses",
-"intro": "Le chou vert fondant, longuement braisé avec des lardons et des saucisses : un plat d'hiver généreux.",
+"origine": "Classique irlandais",
+"titre": "Colcannon",
+"intro": "La purée irlandaise au chou vert et au poireau, généreusement beurrée : un plat d'hiver réconfortant, parfait avec des saucisses ou un jambon.",
 "prep": "20 min",
-"cuisson": "1 h",
+"cuisson": "25 min",
 "pers": "4",
-"niveau": "Facile",
+"niveau": "Très facile",
 "ingredients": [
 [
-"1",
+"1 kg",
+"de pommes de terre Bintje",
+"Pdt Bintje"
+],
+[
+"1/2",
 "chou vert",
 "Chou vert"
 ],
 [
-"200 g",
-"de lardons",
-null
-],
-[
-"4",
-"saucisses de Toulouse ou de Montbéliard",
-null
-],
-[
 "1",
-"oignon jaune",
-"Oignon jaune"
+"poireau",
+"Poireaux"
 ],
 [
-"2",
-"carottes",
-"Carotte"
+"100 g",
+"de beurre",
+null
 ],
 [
-"1 feuille",
-"de laurier",
-"Lauriet"
-],
-[
-"30 cl",
-"de bouillon",
+"20 cl",
+"de lait",
 null
 ],
 [
@@ -1707,21 +1692,21 @@ null
 ]
 ],
 "etapes": [
-"Coupez le chou en quartiers, retirez le trognon et faites-le blanchir 5 min à l'eau bouillante. Égouttez.",
-"Dans une cocotte, faites revenir les lardons, l'oignon émincé et les carottes en rondelles.",
-"Ajoutez le chou, le laurier, le bouillon et les saucisses piquées. Poivrez.",
-"Couvrez et laissez mijoter 50 min à 1 h à feu doux."
+"Épluchez les pommes de terre, coupez-les en morceaux et faites-les cuire 20 min dans l'eau salée.",
+"Pendant ce temps, émincez finement le chou en retirant les grosses côtes, et le poireau en rondelles. Faites-les fondre 10 min à la poêle avec 30 g de beurre, à couvert, en remuant de temps en temps.",
+"Faites chauffer le lait. Égouttez les pommes de terre et écrasez-les au presse-purée avec le lait chaud et 40 g de beurre.",
+"Mélangez le chou et le poireau à la purée, salez et poivrez. Servez en dôme avec le reste du beurre fondu au centre."
 ],
-"conseil": "Un bon chou vert est lourd, aux feuilles bien serrées et craquantes. Il se garde une semaine au frigo, entier."
+"conseil": "Un bon chou vert est lourd pour sa taille, avec des feuilles bien cloquées, croquantes et sans taches. Entier, il se garde une semaine dans le bac à légumes."
 },
 "historique": [
 "Chou farci",
 "Potée auvergnate",
 "Garbure",
 "Soupe au chou",
-"Chou vert braisé aux saucisses"
-],
-"aRevoir": true
+"Chou vert braisé aux saucisses",
+"Colcannon"
+]
 },
 "chou-chinois": {
 "nom": "Chou chinois",
@@ -2067,65 +2052,60 @@ null
 "saison": "Toute l'année",
 "photo": null,
 "recette": {
-"origine": "Grand classique de la cuisine française",
-"titre": "Échalotes confites au vin rouge",
-"intro": "Des échalotes entières fondantes, confites dans un vin rouge réduit : l'accompagnement idéal d'une viande rouge.",
+"origine": "Spécialité nantaise",
+"titre": "Beurre blanc",
+"intro": "La célèbre sauce des bords de Loire, née d'une réduction d'échalotes montée au beurre. Elle accompagne à merveille un poisson poché ou à la vapeur.",
 "prep": "10 min",
-"cuisson": "45 min",
+"cuisson": "15 min",
 "pers": "4",
-"niveau": "Facile",
+"niveau": "Moyen",
 "ingredients": [
 [
-"500 g",
-"d'échalotes",
+"3",
+"échalotes",
 "Échalote"
 ],
 [
-"30 g",
-"de beurre",
+"10 cl",
+"de vin blanc sec (muscadet)",
 null
 ],
 [
-"1 c. à soupe",
-"de sucre",
+"5 cl",
+"de vinaigre de vin blanc",
 null
 ],
 [
-"40 cl",
-"de vin rouge",
+"200 g",
+"de beurre demi-sel bien froid",
 null
 ],
 [
-"2 brins",
-"de thym",
+"4 filets",
+"de poisson blanc (sandre, cabillaud)",
 null
-],
-[
-"1 feuille",
-"de laurier",
-"Lauriet"
 ],
 [
 "",
-"Sel, poivre",
+"Poivre blanc",
 null
 ]
 ],
 "etapes": [
-"Épluchez les échalotes en les gardant entières.",
-"Faites-les dorer 5 min dans le beurre, saupoudrez de sucre et laissez caraméliser légèrement.",
-"Versez le vin, ajoutez le thym et le laurier, salez, poivrez.",
-"Laissez mijoter à couvert 30 min, puis à découvert jusqu'à ce que la sauce soit sirupeuse."
+"Épluchez et hachez très finement les échalotes.",
+"Mettez-les dans une petite casserole avec le vin blanc et le vinaigre. Laissez réduire à feu doux jusqu'à ce qu'il ne reste qu'environ une cuillère à soupe de liquide.",
+"Coupez le beurre en petits dés. À feu très doux, incorporez-les un par un en fouettant sans arrêt : la sauce doit devenir mousseuse et nappante sans jamais bouillir. Poivrez.",
+"Faites cuire le poisson à la vapeur ou au court-bouillon 8 à 10 min, et servez-le aussitôt nappé de beurre blanc."
 ],
-"conseil": "Choisissez des échalotes fermes, à la peau sèche et cuivrée, sans germe. Elles se gardent plusieurs semaines au sec, à l'abri de la lumière."
+"conseil": "Choisissez des échalotes fermes, à la peau sèche et cuivrée, sans germe. Gardez-les dans un endroit frais, sec et aéré : elles se conservent plusieurs semaines."
 },
 "historique": [
 "Tarte tatin aux échalotes",
 "Entrecôte à la bordelaise",
 "Sauce béarnaise",
-"Échalotes confites au vin rouge"
-],
-"aRevoir": true
+"Échalotes confites au vin rouge",
+"Beurre blanc"
+]
 },
 "endive": {
 "nom": "Endive",
@@ -3823,71 +3803,71 @@ null
 "saison": "D'octobre à mars",
 "photo": null,
 "recette": {
-"origine": "Spécialité alsacienne",
-"titre": "Choucroute maison de chou blanc braisé",
-"intro": "Une version rapide de l'esprit choucroute : du chou blanc émincé, braisé avec lardons et genièvre.",
-"prep": "20 min",
-"cuisson": "1 h",
-"pers": "4",
+"origine": "Spécialité japonaise",
+"titre": "Okonomiyaki",
+"intro": "La grande galette japonaise au chou émincé, cuite à la poêle et garnie de poitrine de porc : croustillante dehors, moelleuse dedans.",
+"prep": "15 min",
+"cuisson": "15 min",
+"pers": "2",
 "niveau": "Facile",
 "ingredients": [
 [
-"1",
-"chou blanc",
+"400 g",
+"de chou blanc (1/4 de chou)",
 "Chou blanc (pièce)"
 ],
 [
-"200 g",
-"de lardons",
+"150 g",
+"de farine",
 null
 ],
 [
-"1",
-"oignon jaune",
-"Oignon jaune"
-],
-[
-"6 baies",
-"de genièvre",
+"15 cl",
+"de bouillon",
 null
 ],
 [
-"1 feuille",
-"de laurier",
-"Lauriet"
+"2",
+"œufs",
+"Œufs plein air"
 ],
 [
-"20 cl",
-"de vin blanc sec",
+"6 tranches",
+"de poitrine de porc fine",
 null
 ],
 [
-"4",
-"saucisses de Strasbourg",
+"2 c. à soupe",
+"d'huile",
 null
 ],
 [
 "",
-"Sel, poivre",
+"Mayonnaise et sauce soja pour servir",
+null
+],
+[
+"",
+"Sel",
 null
 ]
 ],
 "etapes": [
-"Émincez finement le chou et l'oignon.",
-"Dans une cocotte, faites revenir les lardons et l'oignon, puis ajoutez le chou.",
-"Ajoutez le vin blanc, le genièvre et le laurier, poivrez, couvrez et laissez cuire 50 min à feu doux.",
-"Ajoutez les saucisses les 10 dernières minutes pour les réchauffer."
+"Émincez le chou très finement en retirant le trognon.",
+"Dans un saladier, fouettez la farine avec le bouillon froid et les œufs, salez, puis ajoutez le chou et mélangez bien.",
+"Faites chauffer l'huile dans une poêle, étalez la pâte en une galette épaisse et posez les tranches de poitrine dessus. Laissez cuire 6 à 7 min à feu moyen, à couvert.",
+"Retournez la galette à l'aide d'une assiette et poursuivez 6 à 7 min, jusqu'à ce que la poitrine soit dorée. Servez nappée de mayonnaise et d'un filet de sauce soja."
 ],
-"conseil": "Choisissez un chou blanc bien lourd et compact, aux feuilles lisses et brillantes. Entier, il se garde jusqu'à deux semaines au frais."
+"conseil": "Un chou blanc bien frais est très serré, lourd et brillant, avec des feuilles qui crissent. Entamé, filmez la coupe : il se garde encore une semaine au frigo."
 },
 "historique": [
 "Coleslaw",
 "Chou blanc braisé aux lardons",
 "Soupe au chou",
 "Gratin de chou blanc",
-"Choucroute maison de chou blanc braisé"
-],
-"aRevoir": true
+"Choucroute maison de chou blanc braisé",
+"Okonomiyaki"
+]
 },
 "courgette-espagne": {
 "nom": "Courgette",
@@ -4579,57 +4559,67 @@ null
 "Mitrailles en papillote au beurre d'herbes",
 "Mitrailles croustillantes écrasées, œuf mollet et rillettes",
 "Pommes de terre sarladaises",
-"Mitrailles rôties à la graisse de canard"
+"Mitrailles rôties à la graisse de canard",
+"Salade de pommes de terre tiède à l'échalote"
 ],
 "recette": {
-"origine": "Spécialité du Sud-Ouest",
-"titre": "Mitrailles rôties à la graisse de canard",
-"intro": "Les petites pommes de terre rôties entières dans la graisse de canard, avec de l'ail en chemise : un régal du Sud-Ouest.",
-"prep": "10 min",
-"cuisson": "40 min",
+"origine": "Classique de bistrot",
+"titre": "Salade de pommes de terre tiède à l'échalote",
+"intro": "La salade de pommes de terre à la parisienne : les petites mitrailles, arrosées de vin blanc encore chaudes, puis d'une vinaigrette à l'échalote et au persil.",
+"prep": "15 min",
+"cuisson": "20 min",
 "pers": "4",
 "niveau": "Très facile",
 "ingredients": [
 [
-"1 kg",
+"800 g",
 "de pommes de terre mitraille",
 "Pdt mitrailles"
 ],
 [
+"2",
+"échalotes",
+"Échalote"
+],
+[
+"1/2 botte",
+"de persil",
+"Persil"
+],
+[
+"5 cl",
+"de vin blanc sec",
+null
+],
+[
+"1 c. à café",
+"de moutarde",
+null
+],
+[
+"1 c. à soupe",
+"de vinaigre de vin",
+null
+],
+[
 "3 c. à soupe",
-"de graisse de canard",
+"d'huile",
 null
-],
-[
-"6 gousses",
-"d'ail",
-"Ail violet"
-],
-[
-"3 brins",
-"de thym",
-null
-],
-[
-"1 feuille",
-"de laurier",
-"Lauriet"
 ],
 [
 "",
-"Fleur de sel, poivre",
+"Sel, poivre",
 null
 ]
 ],
 "etapes": [
-"Préchauffez le four à 200 °C. Lavez les pommes de terre sans les éplucher et séchez-les bien.",
-"Mettez-les dans un plat avec la graisse de canard, les gousses d'ail entières, le thym et le laurier. Mélangez.",
-"Enfournez 40 min en remuant deux fois, jusqu'à ce qu'elles soient dorées et fondantes.",
-"Parsemez de fleur de sel, poivrez et servez avec l'ail confit à écraser."
+"Lavez les mitrailles sans les éplucher et faites-les cuire 15 à 20 min dans l'eau salée froide portée à frémissement : la lame d'un couteau doit y entrer sans résistance.",
+"Égouttez-les, coupez-les en deux et arrosez-les aussitôt du vin blanc, pour qu'elles l'absorbent encore chaudes.",
+"Préparez la vinaigrette avec la moutarde, le vinaigre, le sel, le poivre et l'huile, puis ajoutez les échalotes finement hachées.",
+"Versez la vinaigrette sur les pommes de terre tièdes, parsemez de persil ciselé, mélangez délicatement et servez."
 ],
-"conseil": "Les mitrailles sont de toutes petites pommes de terre à peau fine qu'on cuit entières. Gardez-les dans le noir et au frais, et consommez-les en une à deux semaines."
-},
-"aRevoir": true
+"conseil": "Les mitrailles sont de toutes petites pommes de terre à chair ferme, qui se tiennent parfaitement à la cuisson. Choisissez-les fermes, sans germes ni taches vertes, et gardez-les dans le noir, au frais."
+}
 },
 "poivron-vert": {
 "nom": "Poivron vert",
@@ -6225,11 +6215,12 @@ null
 },
 "litchis": {
 "nom": "Litchis",
-"saison": "",
+"saison": "De novembre à janvier",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "Un litchi mûr a une écorce rose à rouge vif, légèrement souple sous le doigt, sans zones brunes ni sèches. Il doit être lourd dans la main et dégager un parfum de rose quand on le porte au nez. Une écorce qui craque ou noircit signale un fruit qui commence à sécher.",
+"conservation": "À température ambiante, les litchis se gardent 2 à 3 jours. Au frigo, dans un sac ou une boîte pour qu'ils ne se dessèchent pas, ils tiennent 5 à 7 jours. Épluchez-les juste avant de les manger, la chair s'oxyde vite à l'air."
 }
 },
 "paniers": [
