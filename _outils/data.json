@@ -4177,22 +4177,32 @@ null
 "saison": "De mai à octobre",
 "photo": null,
 "recette": {
-"origine": "Grand classique de la cuisine française",
-"titre": "Blanquette de veau à l'ancienne",
-"intro": "La blanquette d'autrefois, avec ses petits oignons grelots et ses champignons dans une sauce crémeuse.",
+"origine": "Grand classique de la cuisine bourguignonne",
+"titre": "Coq au vin",
+"intro": "Le grand plat mijoté de Bourgogne : le poulet cuit doucement dans le vin rouge avec lardons, champignons et petits oignons grelots.",
 "prep": "30 min",
-"cuisson": "2 h",
+"cuisson": "1 h 45",
 "pers": "6",
 "niveau": "Moyen",
 "ingredients": [
 [
-"300 g",
-"d'oignons grelots",
+"1",
+"coq ou gros poulet fermier coupé en morceaux",
+null
+],
+[
+"20",
+"oignons grelots",
 "Oignon grelot"
 ],
 [
-"1,2 kg",
-"de veau (épaule, tendron)",
+"75 cl",
+"de vin rouge corsé",
+null
+],
+[
+"200 g",
+"de lardons",
 null
 ],
 [
@@ -4206,23 +4216,13 @@ null
 "Carotte"
 ],
 [
-"1 feuille",
-"de laurier",
-"Lauriet"
+"2 gousses",
+"d'ail",
+"Ail violet"
 ],
 [
 "40 g",
-"de beurre",
-null
-],
-[
-"40 g",
-"de farine",
-null
-],
-[
-"20 cl",
-"de crème fraîche",
+"de beurre et 2 c. à soupe de farine",
 null
 ],
 [
@@ -4232,20 +4232,20 @@ null
 ]
 ],
 "etapes": [
-"Mettez le veau dans une cocotte, couvrez d'eau froide, portez à ébullition et écumez. Ajoutez les carottes, le laurier, du sel et du poivre, puis laissez cuire 1 h 30.",
-"Faites cuire les oignons grelots épluchés et les champignons 15 min dans un peu de bouillon de cuisson.",
-"Préparez un roux avec le beurre et la farine, mouillez avec 50 cl de bouillon et faites épaissir.",
-"Ajoutez la crème, puis la viande, les oignons et les champignons. Réchauffez 10 min sans bouillir et servez avec du riz."
+"La veille si possible, couvrez les morceaux de volaille avec le vin, les carottes en rondelles et l'ail écrasé, et laissez mariner au frais.",
+"Égouttez la volaille et séchez-la. Dans une cocotte, faites dorer les lardons et les oignons grelots épluchés dans le beurre, puis retirez-les. Faites dorer la volaille de tous côtés à leur place.",
+"Saupoudrez de farine, remuez 2 min, puis versez la marinade avec les carottes et l'ail. Salez, poivrez, couvrez et laissez mijoter 1 h 15 à feu doux.",
+"Ajoutez les lardons, les oignons grelots et les champignons coupés en quatre, puis prolongez la cuisson 30 min. Servez avec des pommes de terre vapeur ou des pâtes fraîches."
 ],
-"conseil": "Les oignons grelots doivent être bien fermes et secs. Pour les éplucher facilement, plongez-les 1 min dans l'eau bouillante. Ils se gardent un mois au sec."
+"conseil": "Choisissez des oignons grelots bien fermes, à la peau sèche et brillante, sans germe. Pour les éplucher sans peine, ébouillantez-les 1 minute. Ils se gardent plusieurs semaines dans un endroit frais, sec et aéré."
 },
 "historique": [
 "Oignons grelots glacés à brun",
 "Bœuf bourguignon",
 "Petits pois à la française",
-"Blanquette de veau à l'ancienne"
-],
-"aRevoir": true
+"Blanquette de veau à l'ancienne",
+"Coq au vin"
+]
 },
 "oignon-roscoff": {
 "nom": "Oignon de Roscoff",
@@ -6239,18 +6239,63 @@ null
 },
 "clementine-corse-12kg": {
 "nom": "Clémentine corse 12kg",
-"saison": "",
+"saison": "De novembre à janvier",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "La clémentine de Corse est cueillie mûre : sa peau doit être d'un orange vif et brillant, fine et bien tendue sur les quartiers. Elle doit paraître lourde dans la main, signe qu'elle est juteuse. Ses feuilles, vertes et souples, montrent qu'elle a été cueillie il y a peu.",
+"conservation": "Gardez-les dans un endroit frais et aéré, à l'abri du soleil : elles se conservent environ une semaine, jusqu'à deux semaines dans le bac à légumes du réfrigérateur. Pour un colis de 12 kg, étalez-les plutôt que de les laisser entassées et retirez aussitôt celles qui s'abîment pour protéger les autres. Sortez-les du frigo un peu avant de les déguster, elles auront plus de goût."
 },
 "pdt-celtiane": {
 "nom": "Pdt celtiane",
-"saison": "",
+"saison": "De juillet à mars",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Pommes de terre sarladaises"
+],
+"recette": {
+"origine": "Spécialité du Périgord",
+"titre": "Pommes de terre sarladaises",
+"intro": "Des pommes de terre rissolées dans la graisse de canard, puis parfumées d'ail et de persil : l'accompagnement incontournable du confit et du magret. La Celtiane, à chair ferme, tient parfaitement à la cuisson.",
+"prep": "15 min",
+"cuisson": "35 min",
+"pers": "4",
+"niveau": "Facile",
+"ingredients": [
+[
+"1 kg",
+"de pommes de terre Celtiane",
+"Pdt celtiane"
+],
+[
+"4 c. à soupe",
+"de graisse de canard",
+null
+],
+[
+"3 gousses",
+"d'ail",
+"Ail violet"
+],
+[
+"1/2 bouquet",
+"de persil plat",
+"Persil"
+],
+[
+"",
+"Sel, poivre",
+null
+]
+],
+"etapes": [
+"Épluchez les pommes de terre, coupez-les en rondelles de 3 à 4 mm, rincez-les et séchez-les soigneusement dans un torchon.",
+"Faites chauffer la graisse de canard dans une grande poêle, ajoutez les pommes de terre et faites-les dorer 10 min à feu vif en les retournant.",
+"Baissez le feu, couvrez et laissez cuire 20 min en remuant de temps en temps, jusqu'à ce qu'elles soient tendres et bien dorées.",
+"Hachez l'ail et le persil, ajoutez-les 5 min avant la fin, salez, poivrez et servez aussitôt."
+],
+"conseil": "La Celtiane a une peau fine jaune clair et une chair ferme qui ne se défait pas : idéale sautée, en salade ou à la vapeur. Choisissez-la bien ferme, sans tache verte ni germe, et gardez-la dans un endroit frais, sombre et aéré, jamais au réfrigérateur."
+}
 }
 },
 "paniers": [
