@@ -6278,11 +6278,12 @@ null
 },
 "litchi-madagascar": {
 "nom": "Litchi Madagascar",
-"saison": "",
+"saison": "De fin novembre à janvier",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "Un litchi de Madagascar mûr a une coque rose vif à rouge, sèche et légèrement souple sous le doigt, avec ses petites aspérités bien marquées. Évitez les fruits à la coque brunie ou noircie, signe qu'ils ont été cueillis depuis longtemps. La chair doit être translucide, juteuse et parfumée, avec un goût sucré légèrement musqué.",
+"conservation": "Gardez les litchis au réfrigérateur, dans le bac à légumes, dans un sachet en papier ou une boîte légèrement aérée : ils s'y conservent 5 à 7 jours. À température ambiante, consommez-les dans les 2 à 3 jours car leur coque brunit et sèche vite. Ne les décortiquez qu'au moment de les déguster."
 }
 },
 "paniers": [
