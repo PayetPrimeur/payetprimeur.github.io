@@ -534,13 +534,6 @@
 "actif": true
 },
 {
-"n": "Kiwi rouge",
-"c": "Fruit",
-"id": "kiwi-rouge",
-"page": "kiwi-rouge",
-"actif": true
-},
-{
 "n": "Kiwi vert",
 "c": "Fruit",
 "id": "kiwi-vert",
@@ -765,13 +758,6 @@
 "actif": true
 },
 {
-"n": "Pdt Monique",
-"c": "Légume",
-"id": "pdt-monique",
-"page": "pdt-monique",
-"actif": true
-},
-{
 "n": "Persil",
 "c": "Aromate",
 "id": "persil",
@@ -798,13 +784,6 @@
 "id": "poche-de-pruneaux-500g-mi-cuit",
 "page": null,
 "actif": false
-},
-{
-"n": "Poire comice",
-"c": "Fruit",
-"id": "poire-comice",
-"page": "poire-comice",
-"actif": true
 },
 {
 "n": "Poire conférence",
