@@ -548,6 +548,13 @@
 "actif": true
 },
 {
+"n": "Litchi réunion",
+"c": "Fruit",
+"id": "litchi-reunion",
+"page": "litchi-reunion",
+"actif": true
+},
+{
 "n": "Litchis",
 "c": "Fruit",
 "id": "litchis",
@@ -786,6 +793,13 @@
 "actif": false
 },
 {
+"n": "Poire comice brienne",
+"c": "Fruit",
+"id": "poire-comice-brienne",
+"page": "poire-comice-brienne",
+"actif": true
+},
+{
 "n": "Poire conférence",
 "c": "Fruit",
 "id": "poire",
@@ -986,6 +1000,13 @@
 "c": "Légume",
 "id": "tomate-ronde",
 "page": "tomate-ronde",
+"actif": true
+},
+{
+"n": "Pommes bio",
+"c": "Fruit",
+"id": "pommes-bio",
+"page": "pommes-bio",
 "actif": true
 }
 ],
@@ -6263,6 +6284,30 @@ null
 "type": "fruit",
 "maturite": "Un litchi de Madagascar mûr a une coque rose vif à rouge, sèche et légèrement souple sous le doigt, avec ses petites aspérités bien marquées. Évitez les fruits à la coque brunie ou noircie, signe qu'ils ont été cueillis depuis longtemps. La chair doit être translucide, juteuse et parfumée, avec un goût sucré légèrement musqué.",
 "conservation": "Gardez les litchis au réfrigérateur, dans le bac à légumes, dans un sachet en papier ou une boîte légèrement aérée : ils s'y conservent 5 à 7 jours. À température ambiante, consommez-les dans les 2 à 3 jours car leur coque brunit et sèche vite. Ne les décortiquez qu'au moment de les déguster."
+},
+"litchi-reunion": {
+"nom": "Litchi réunion",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
+},
+"poire-comice-brienne": {
+"nom": "Poire comice brienne",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
+},
+"pommes-bio": {
+"nom": "Pommes bio",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
 }
 },
 "paniers": [
