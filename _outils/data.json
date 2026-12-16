@@ -6267,14 +6267,6 @@ null
 },
 "paniers": [
 {
-"id": "panier-avocat-petit-a-la-piece",
-"nom": "Avocat petit à la pièce",
-"contenu": [],
-"recettes": [],
-"recettesPour": [],
-"semaine": ""
-},
-{
 "id": "panier-bananes",
 "nom": "Bananes",
 "contenu": [],
@@ -6291,22 +6283,6 @@ null
 "semaine": ""
 },
 {
-"id": "panier-chou-fleur-a-la-piece",
-"nom": "Chou fleur à la pièce",
-"contenu": [],
-"recettes": [],
-"recettesPour": [],
-"semaine": ""
-},
-{
-"id": "panier-citron-1-piece",
-"nom": "Citron 1 pièce",
-"contenu": [],
-"recettes": [],
-"recettesPour": [],
-"semaine": ""
-},
-{
 "id": "panier-clementine",
 "nom": "Clémentine",
 "contenu": [],
@@ -6317,14 +6293,6 @@ null
 {
 "id": "panier-oeuf-plein-air",
 "nom": "Œuf plein air",
-"contenu": [],
-"recettes": [],
-"recettesPour": [],
-"semaine": ""
-},
-{
-"id": "panier-oignon-a-la-piece",
-"nom": "Oignon à la pièce",
 "contenu": [],
 "recettes": [],
 "recettesPour": [],
