@@ -6287,27 +6287,27 @@ null
 },
 "litchi-reunion": {
 "nom": "Litchi réunion",
-"saison": "",
+"saison": "De mi-novembre à janvier",
+"type": "fruit",
 "photo": null,
-"historique": [],
-"aRevoir": true,
-"type": "fruit"
+"maturite": "Un litchi de La Réunion bien mûr a une coque rouge vif à rouge rosé, sans zones vertes, et légèrement souple sous le doigt. La branche doit encore être fraîche et la coque ne pas être noircie ni sèche. Il ne mûrit plus après la cueillette : choisissez-le déjà bien coloré et parfumé.",
+"conservation": "Gardez les litchis au réfrigérateur, dans un sac papier ou une boîte, dans le bac à légumes : ils se conservent 4 à 5 jours. À température ambiante, la coque brunit et sèche en 1 à 2 jours. Laissez-les sur leur branche jusqu'au moment de les déguster, ils restent plus frais."
 },
 "poire-comice-brienne": {
 "nom": "Poire comice brienne",
-"saison": "",
+"saison": "D'octobre à janvier",
+"type": "fruit",
 "photo": null,
-"historique": [],
-"aRevoir": true,
-"type": "fruit"
+"maturite": "La Comice est mûre quand la chair cède légèrement sous une pression du pouce près de la queue. Sa peau vert-jaune se teinte de jaune doré, parfois de rouge, et elle dégage un parfum sucré. Elle doit être fondante et très juteuse : si elle est encore dure, attendez quelques jours.",
+"conservation": "Laissez-la mûrir à température ambiante, à l'abri du soleil, 2 à 4 jours. Une fois mûre, mettez-la au réfrigérateur pour la garder 3 à 4 jours de plus. Manipulez-la délicatement, car sa peau fine marque vite."
 },
 "pommes-bio": {
 "nom": "Pommes bio",
-"saison": "",
+"saison": "De septembre à avril",
+"type": "fruit",
 "photo": null,
-"historique": [],
-"aRevoir": true,
-"type": "fruit"
+"maturite": "Une pomme bio mûre est ferme sous le doigt, avec une peau tendue et bien colorée selon la variété, et un bon parfum fruité près de la queue. Les petites taches ou une peau un peu irrégulière sont normales en bio et ne gênent pas le goût. Évitez les fruits ridés ou mous au toucher.",
+"conservation": "Conservez-les au frais, idéalement dans le bac à légumes du réfrigérateur : elles gardent leur croquant 2 à 3 semaines. Dans une corbeille à température ambiante, comptez environ une semaine. Tenez-les à l'écart des autres fruits et légumes, car elles les font mûrir plus vite."
 }
 },
 "paniers": [
