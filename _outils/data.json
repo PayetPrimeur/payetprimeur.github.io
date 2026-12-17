@@ -177,13 +177,6 @@
 "actif": true
 },
 {
-"n": "Chayotte",
-"c": "Légume",
-"id": "chayotte",
-"page": "chayotte",
-"actif": true
-},
-{
 "n": "Chorizo basque",
 "c": "Épicerie",
 "id": "chorizo-basque",
@@ -877,6 +870,13 @@
 "actif": true
 },
 {
+"n": "Pommes bio",
+"c": "Fruit",
+"id": "pommes-bio",
+"page": "pommes-bio",
+"actif": true
+},
+{
 "n": "Pommes compotes",
 "c": "Fruit",
 "id": "pommes-compotes",
@@ -1000,13 +1000,6 @@
 "c": "Légume",
 "id": "tomate-ronde",
 "page": "tomate-ronde",
-"actif": true
-},
-{
-"n": "Pommes bio",
-"c": "Fruit",
-"id": "pommes-bio",
-"page": "pommes-bio",
 "actif": true
 }
 ],
