@@ -37,6 +37,13 @@
 "actif": false
 },
 {
+"n": "Artichaut",
+"c": "Légume",
+"id": "artichaut",
+"page": "artichaut",
+"actif": true
+},
+{
 "n": "Assiette de charcut",
 "c": "Épicerie",
 "id": "assiette-de-charcut",
@@ -1000,6 +1007,13 @@
 "c": "Légume",
 "id": "tomate-ronde",
 "page": "tomate-ronde",
+"actif": true
+},
+{
+"n": "Tomate grappe",
+"c": "Légume",
+"id": "tomate-grappe",
+"page": "tomate-grappe",
 "actif": true
 }
 ],
@@ -6301,6 +6315,20 @@ null
 "photo": null,
 "maturite": "Une pomme bio mûre est ferme sous le doigt, avec une peau tendue et bien colorée selon la variété, et un bon parfum fruité près de la queue. Les petites taches ou une peau un peu irrégulière sont normales en bio et ne gênent pas le goût. Évitez les fruits ridés ou mous au toucher.",
 "conservation": "Conservez-les au frais, idéalement dans le bac à légumes du réfrigérateur : elles gardent leur croquant 2 à 3 semaines. Dans une corbeille à température ambiante, comptez environ une semaine. Tenez-les à l'écart des autres fruits et légumes, car elles les font mûrir plus vite."
+},
+"artichaut": {
+"nom": "Artichaut",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true
+},
+"tomate-grappe": {
+"nom": "Tomate grappe",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true
 }
 },
 "paniers": [
