@@ -6318,17 +6318,125 @@ null
 },
 "artichaut": {
 "nom": "Artichaut",
-"saison": "",
+"saison": "De mai à septembre, et l'hiver en provenance d'Espagne",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Artichauts à la vinaigrette"
+],
+"recette": {
+"origine": "Grand classique de la cuisine française",
+"titre": "Artichauts à la vinaigrette",
+"intro": "Le gros artichaut cuit entier, qu'on effeuille à table en trempant chaque feuille dans une vinaigrette à l'échalote, avant de savourer le fond.",
+"prep": "10 min",
+"cuisson": "35 min",
+"pers": "4",
+"niveau": "Très facile",
+"ingredients": [
+[
+"4",
+"gros artichauts",
+"Artichaut"
+],
+[
+"1",
+"échalote",
+"Échalote"
+],
+[
+"2 c. à soupe",
+"vinaigre de vin",
+null
+],
+[
+"1 c. à café",
+"moutarde",
+null
+],
+[
+"6 c. à soupe",
+"huile",
+null
+],
+[
+"1 petit bouquet",
+"persil",
+"Persil"
+],
+[
+"",
+"gros sel, sel fin et poivre",
+null
+]
+],
+"etapes": [
+"Cassez la queue des artichauts à ras du fond en la tordant (les fibres partent avec), retirez les petites feuilles abîmées du dessous et rincez-les bien tête en bas.",
+"Plongez-les dans une grande casserole d'eau bouillante salée au gros sel et laissez cuire 30 à 40 minutes selon leur taille : ils sont cuits quand une feuille du milieu se détache sans résistance.",
+"Pendant ce temps, préparez la vinaigrette : mélangez la moutarde, le vinaigre, le sel et le poivre, puis ajoutez l'huile en fouettant. Incorporez l'échalote et le persil finement hachés.",
+"Égouttez les artichauts tête en bas quelques minutes. Servez-les tièdes avec la vinaigrette en coupelle : effeuillez-les, trempez la base charnue des feuilles, puis retirez le foin pour déguster le fond."
+],
+"conseil": "Choisissez un artichaut lourd pour sa taille, aux feuilles bien serrées et cassantes, sans taches noires. Il se garde 3 à 4 jours au bas du réfrigérateur, la queue dans un peu d'eau comme un bouquet."
+}
 },
 "tomate-grappe": {
 "nom": "Tomate grappe",
-"saison": "",
+"saison": "De juin à octobre en pleine terre, sous serre le reste de l'année",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Tomates à la provençale"
+],
+"recette": {
+"origine": "Spécialité provençale",
+"titre": "Tomates à la provençale",
+"intro": "Des demi-tomates rôties au four sous une persillade dorée : l'accompagnement idéal d'une viande grillée ou d'un poisson.",
+"prep": "15 min",
+"cuisson": "45 min",
+"pers": "4",
+"niveau": "Très facile",
+"ingredients": [
+[
+"8",
+"tomates grappe",
+"Tomate grappe"
+],
+[
+"3 gousses",
+"ail violet",
+"Ail violet"
+],
+[
+"1 bouquet",
+"persil plat",
+"Persil"
+],
+[
+"4 c. à soupe",
+"chapelure",
+null
+],
+[
+"5 c. à soupe",
+"huile d'olive",
+null
+],
+[
+"1 pincée",
+"sucre",
+null
+],
+[
+"",
+"sel et poivre",
+null
+]
+],
+"etapes": [
+"Préchauffez le four à 180 °C. Coupez les tomates en deux dans l'épaisseur, épépinez-les légèrement avec une petite cuillère, salez-les et retournez-les 10 minutes sur une grille pour qu'elles rendent leur eau.",
+"Hachez finement l'ail et le persil, mélangez-les avec la chapelure, du poivre et 3 cuillerées d'huile d'olive.",
+"Rangez les tomates côté coupé vers le haut dans un plat huilé, saupoudrez d'une pincée de sucre puis répartissez la persillade en la tassant un peu.",
+"Arrosez du reste d'huile et enfournez 40 à 45 minutes, jusqu'à ce que les tomates soient fondantes et le dessus bien doré. Servez chaud ou tiède."
+],
+"conseil": "Prenez des tomates grappe encore attachées à leur tige verte et bien parfumée : c'est le signe de fraîcheur. Ne les mettez jamais au réfrigérateur, elles perdraient leur goût ; gardez-les à température ambiante, à l'abri du soleil, 4 à 5 jours."
+}
 }
 },
 "paniers": [
