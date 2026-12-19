@@ -23,10 +23,24 @@
 "actif": true
 },
 {
+"n": "Ana pain de sucre",
+"c": "Fruit",
+"id": "ana-pain-de-sucre",
+"page": "ana-pain-de-sucre",
+"actif": true
+},
+{
 "n": "Ananas sweet",
 "c": "Fruit",
 "id": "ananas",
 "page": "ananas",
+"actif": true
+},
+{
+"n": "Ananas victoria",
+"c": "Fruit",
+"id": "ananas-victoria",
+"page": "ananas-victoria",
 "actif": true
 },
 {
@@ -1000,6 +1014,13 @@
 "c": "Légume",
 "id": "tomate-ronde",
 "page": "tomate-ronde",
+"actif": true
+},
+{
+"n": "Poivron jaune",
+"c": "Légume",
+"id": "poivron-jaune",
+"page": "poivron-jaune",
 "actif": true
 }
 ],
@@ -6423,6 +6444,22 @@ null
 ],
 "conseil": "Prenez des tomates grappe encore attachées à leur tige verte et bien parfumée : c'est le signe de fraîcheur. Ne les mettez jamais au réfrigérateur, elles perdraient leur goût ; gardez-les à température ambiante, à l'abri du soleil, 4 à 5 jours."
 }
+},
+"ana-pain-de-sucre": {
+"nom": "Ana pain de sucre",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
+},
+"ananas-victoria": {
+"nom": "Ananas victoria",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
 }
 },
 "paniers": [
