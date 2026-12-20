@@ -821,6 +821,13 @@
 "actif": true
 },
 {
+"n": "Poivron jaune",
+"c": "Légume",
+"id": "poivron-jaune",
+"page": "poivron-jaune",
+"actif": true
+},
+{
 "n": "Poivron vert",
 "c": "Légume",
 "id": "poivron-vert",
@@ -1017,10 +1024,10 @@
 "actif": true
 },
 {
-"n": "Poivron jaune",
-"c": "Légume",
-"id": "poivron-jaune",
-"page": "poivron-jaune",
+"n": "Romarin",
+"c": "Aromate",
+"id": "romarin",
+"page": "romarin",
 "actif": true
 }
 ],
@@ -6462,6 +6469,13 @@ null
 "type": "fruit",
 "maturite": "Le Victoria est un petit ananas de La Réunion ou de Maurice, très parfumé. Mûr, son écorce passe du vert au jaune doré depuis la base, il sent fort l'ananas au niveau du pied et ses yeux sont bien bombés. Il doit rester ferme, sans zones molles ni odeur fermentée.",
 "conservation": "Gardez-le à température ambiante, à l'abri du soleil, et mangez-le dans les 3 à 5 jours. Évitez le frigo tant qu'il est entier, il perdrait son parfum. Coupé, il se conserve 2 à 3 jours au frais dans une boîte fermée ; son cœur, tendre, se mange aussi."
+},
+"romarin": {
+"nom": "Romarin",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true
 }
 },
 "paniers": [
