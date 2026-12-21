@@ -6472,10 +6472,59 @@ null
 },
 "romarin": {
 "nom": "Romarin",
-"saison": "",
+"saison": "Toute l'année, plus parfumé au printemps",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Pommes de terre grenaille rôties au romarin et à l'ail"
+],
+"recette": {
+"origine": "Grand classique de la cuisine méditerranéenne",
+"titre": "Pommes de terre grenaille rôties au romarin et à l'ail",
+"intro": "Des petites pommes de terre rôties entières au four avec de l'ail en chemise et des branches de romarin : croustillantes dehors, fondantes dedans, parfaites avec un rôti ou une volaille.",
+"prep": "10 min",
+"cuisson": "45 min",
+"pers": "4",
+"niveau": "Très facile",
+"ingredients": [
+[
+"1 kg",
+"de pommes de terre mitrailles (grenaille)",
+"Pdt mitrailles"
+],
+[
+"4 branches",
+"de romarin frais",
+"Romarin"
+],
+[
+"8 gousses",
+"d'ail violet",
+"Ail violet"
+],
+[
+"4 c. à soupe",
+"d'huile d'olive",
+null
+],
+[
+"1 c. à café",
+"de gros sel",
+null
+],
+[
+"",
+"Poivre du moulin",
+null
+]
+],
+"etapes": [
+"Préchauffez le four à 200 °C. Lavez et brossez les pommes de terre sans les éplucher, puis séchez-les bien dans un torchon ; coupez en deux les plus grosses.",
+"Mettez-les dans un grand plat avec les gousses d'ail non épluchées et légèrement écrasées. Effeuillez deux branches de romarin par-dessus et ajoutez les deux autres entières.",
+"Arrosez d'huile d'olive, ajoutez le gros sel et le poivre, puis mélangez avec les mains pour bien enrober chaque pomme de terre. Étalez en une seule couche.",
+"Enfournez 40 à 45 min en remuant deux fois, jusqu'à ce que les pommes de terre soient dorées et que la pointe d'un couteau s'y enfonce sans résistance. Servez aussitôt avec l'ail confit à écraser."
+],
+"conseil": "Choisissez un romarin aux aiguilles bien vertes, fermes et très parfumées quand on les froisse. Il se garde une à deux semaines au réfrigérateur enveloppé dans un papier absorbant légèrement humide, et il sèche très bien suspendu tête en bas."
+}
 }
 },
 "paniers": [
