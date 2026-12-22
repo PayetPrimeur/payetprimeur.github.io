@@ -10,7 +10,7 @@ if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 const auth = firebase.auth();
 let role = null; // "admin" ou "equipe", lu dans acces/<uid> (modifiable seulement depuis la console Firebase)
-const APP_V = "202612221515";
+const APP_V = "202612221516";
 // mise à jour automatique : si une version plus récente est en ligne, on recharge une fois
 (function checkVersion() {
   const run = () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => {
@@ -301,7 +301,7 @@ function orderSheet(id) {
       <div class="two"><label class="field">Client<input id="f-client" value="${esc(r.client)}" autocomplete="off" placeholder="Ex : Jean Dupont"></label>
         <label class="field">Date de retrait<input id="f-date" type="date" value="${esc(r.date)}"></label></div>
       <label class="field">Téléphone<input id="f-tel" type="tel" value="${esc(r.tel)}" placeholder="06 12 34 56 78"></label>
-      <label class="field">Notes<textarea id="f-desc" rows="2" placeholder="Détails (facultatif)">${esc(r.desc)}</textarea></label>
+      <label class="field">${st.type === "Corbeille" ? "Contenu de la corbeille" : "Notes"}<textarea id="f-desc" rows="${st.type === "Corbeille" ? 3 : 2}" placeholder="${st.type === "Corbeille" ? "Ex : corbeille de fruits 30 €, avec ananas" : "Détails (facultatif)"}">${esc(r.desc)}</textarea></label>
       <p class="err" id="f-err" role="alert"></p>
       <button type="button" class="btn main wide" id="f-save">${id ? "Enregistrer les modifications" : "Enregistrer la commande"}</button>
       ${id ? (st.confirmDel
