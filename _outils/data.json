@@ -408,6 +408,13 @@
 "actif": false
 },
 {
+"n": "Estragon",
+"c": "Aromate",
+"id": "estragon",
+"page": "estragon",
+"actif": true
+},
+{
 "n": "Fenouil",
 "c": "Légume",
 "id": "fenouil",
@@ -461,6 +468,13 @@
 "c": "Épicerie",
 "id": "huile-de-noisette",
 "page": null,
+"actif": true
+},
+{
+"n": "Jeune pousse petit pois",
+"c": "Aromate",
+"id": "jeune-pousse-petit-pois",
+"page": "jeune-pousse-petit-pois",
 "actif": true
 },
 {
@@ -1028,6 +1042,13 @@
 "c": "Légume",
 "id": "tomate-ronde",
 "page": "tomate-ronde",
+"actif": true
+},
+{
+"n": "Cerfeuil",
+"c": "Aromate",
+"id": "cerfeuil",
+"page": "cerfeuil",
 "actif": true
 }
 ],
@@ -6525,6 +6546,27 @@ null
 ],
 "conseil": "Choisissez un romarin aux aiguilles bien vertes, fermes et très parfumées quand on les froisse. Il se garde une à deux semaines au réfrigérateur enveloppé dans un papier absorbant légèrement humide, et il sèche très bien suspendu tête en bas."
 }
+},
+"estragon": {
+"nom": "Estragon",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true
+},
+"jeune-pousse-petit-pois": {
+"nom": "Jeune pousse petit pois",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true
+},
+"cerfeuil": {
+"nom": "Cerfeuil",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true
 }
 },
 "paniers": [
