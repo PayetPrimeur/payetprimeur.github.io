@@ -6549,24 +6549,186 @@ null
 },
 "estragon": {
 "nom": "Estragon",
-"saison": "",
+"saison": "Toute l'année, au mieux du printemps à l'automne",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Poulet à l'estragon"
+],
+"recette": {
+"origine": "Grand classique de la cuisine française",
+"titre": "Poulet à l'estragon",
+"intro": "Un poulet doré puis mijoté dans une sauce à la crème parfumée à l'estragon, dont la note anisée fait tout le charme du plat.",
+"prep": "15 min",
+"cuisson": "45 min",
+"pers": "4",
+"niveau": "Facile",
+"ingredients": [
+[
+"1 (1,5 kg)",
+"poulet découpé en morceaux",
+null
+],
+[
+"1 botte",
+"d'estragon frais",
+"Estragon"
+],
+[
+"2",
+"échalotes",
+"Échalote"
+],
+[
+"20 cl",
+"de vin blanc sec",
+null
+],
+[
+"25 cl",
+"de crème fraîche épaisse",
+null
+],
+[
+"30 g",
+"de beurre",
+null
+],
+[
+"1 c. à soupe",
+"d'huile",
+null
+],
+[
+"",
+"Sel, poivre",
+null
+]
+],
+"etapes": [
+"Effeuillez l'estragon : gardez les tiges d'un côté et hachez finement les feuilles. Épluchez et ciselez les échalotes.",
+"Dans une cocotte, faites chauffer le beurre et l'huile, puis dorez les morceaux de poulet sur toutes les faces pendant une dizaine de minutes. Salez, poivrez, retirez-les.",
+"Faites fondre les échalotes dans la cocotte 2 min, versez le vin blanc en grattant les sucs, remettez le poulet et ajoutez les tiges d'estragon. Couvrez et laissez mijoter 30 min à feu doux.",
+"Retirez les tiges, ajoutez la crème et la moitié des feuilles hachées, laissez réduire 5 min à découvert. Parsemez du reste d'estragon au moment de servir, avec du riz ou des pommes vapeur."
+],
+"conseil": "Choisissez un estragon aux feuilles bien vertes et fermes, sans taches noires. Gardez-le enveloppé dans un papier absorbant humide au bac à légumes : il tient 4 à 5 jours."
+}
 },
 "jeune-pousse-petit-pois": {
 "nom": "Jeune pousse petit pois",
-"saison": "",
+"saison": "Toute l'année (pousses cultivées), meilleures en hiver et au printemps",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Pousses de petit pois sautées à l'ail"
+],
+"recette": {
+"origine": "Classique de la cuisine chinoise",
+"titre": "Pousses de petit pois sautées à l'ail",
+"intro": "Le plat de légumes vert le plus simple des tables chinoises : les pousses sont saisies quelques instants à feu vif avec de l'ail, et restent croquantes et sucrées.",
+"prep": "10 min",
+"cuisson": "3 min",
+"pers": "2",
+"niveau": "Très facile",
+"ingredients": [
+[
+"200 g",
+"de jeunes pousses de petit pois",
+"Jeune pousse petit pois"
+],
+[
+"3 gousses",
+"d'ail",
+"Ail violet"
+],
+[
+"1 petit morceau",
+"de gingembre",
+"Gingembre"
+],
+[
+"2 c. à soupe",
+"d'huile neutre",
+null
+],
+[
+"1 pincée",
+"de sucre",
+null
+],
+[
+"",
+"Sel",
+null
+]
+],
+"etapes": [
+"Rincez les pousses à l'eau froide, essorez-les bien et retirez les tiges les plus dures. Épluchez l'ail et le gingembre, émincez l'ail et taillez le gingembre en fins bâtonnets.",
+"Faites chauffer l'huile dans un wok ou une grande poêle à feu vif, puis faites revenir l'ail et le gingembre 20 secondes sans les laisser brunir.",
+"Ajoutez les pousses d'un coup et sautez-les 1 à 2 min en remuant sans cesse, juste jusqu'à ce qu'elles tombent un peu.",
+"Salez, ajoutez la pincée de sucre, mélangez et servez aussitôt, en accompagnement d'un riz blanc ou d'une viande grillée."
+],
+"conseil": "Prenez des pousses d'un vert franc, aux feuilles tendres et aux vrilles fermes, sans jaunissement. Gardez-les au frais dans leur barquette ou un sac et consommez-les sous 2 à 3 jours."
+}
 },
 "cerfeuil": {
 "nom": "Cerfeuil",
-"saison": "",
+"saison": "Toute l'année, au mieux de l'automne au printemps",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Potage au cerfeuil"
+],
+"recette": {
+"origine": "Grand classique de la cuisine française",
+"titre": "Potage au cerfeuil",
+"intro": "Une soupe de grand-mère à base de pommes de terre et de poireau, relevée au dernier moment par une grosse poignée de cerfeuil frais.",
+"prep": "15 min",
+"cuisson": "30 min",
+"pers": "4",
+"niveau": "Très facile",
+"ingredients": [
+[
+"1 botte",
+"de cerfeuil",
+"Cerfeuil"
+],
+[
+"500 g",
+"de pommes de terre",
+"Pdt Bintje"
+],
+[
+"1",
+"poireau",
+"Poireaux"
+],
+[
+"30 g",
+"de beurre",
+null
+],
+[
+"1 l",
+"de bouillon de volaille ou de légumes",
+null
+],
+[
+"10 cl",
+"de crème fraîche",
+null
+],
+[
+"",
+"Sel, poivre",
+null
+]
+],
+"etapes": [
+"Lavez et émincez le blanc du poireau. Épluchez les pommes de terre et coupez-les en cubes.",
+"Faites fondre le poireau dans le beurre 5 min à feu doux, ajoutez les pommes de terre et le bouillon. Salez, poivrez et laissez cuire 25 min à frémissement.",
+"Effeuillez le cerfeuil. Mixez le potage avec les deux tiers du cerfeuil et la crème, puis rectifiez l'assaisonnement.",
+"Servez bien chaud, parsemé du reste de cerfeuil ciselé au dernier moment pour garder tout son parfum."
+],
+"conseil": "Le cerfeuil est fragile : choisissez des feuilles bien vertes, fines et non flétries. Gardez-le dans un verre d'eau au réfrigérateur ou dans un papier humide, et utilisez-le sous 2 à 3 jours, toujours cru ou ajouté en fin de cuisson."
+}
 }
 },
 "paniers": [
