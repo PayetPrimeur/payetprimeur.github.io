@@ -10,7 +10,7 @@ if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 const auth = firebase.auth();
 let role = null; // "admin" ou "equipe", lu dans acces/<uid> (modifiable seulement depuis la console Firebase)
-const APP_V = "202612032021";
+const APP_V = "202612221515";
 // mise à jour automatique : si une version plus récente est en ligne, on recharge une fois
 (function checkVersion() {
   const run = () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => {
@@ -40,7 +40,7 @@ function majCategories() {
   st.textContent = css;
 }
 const CAT_LABEL = { "Fruit": "Fruits", "Légume": "Légumes", "Aromate": "Aromates", "Épicerie": "Épicerie", "Fourniture": "Fournitures", "Plateaux": "Plateaux", "Panier de la semaine": "Paniers" };
-const TYPES = [["Retrait libre", "Libre"], ["Panier", "Panier"], ["Panier Garni", "Panier garni"], ["Plateau", "Plateau"]];
+const TYPES = [["Retrait libre", "Libre"], ["Panier", "Panier"], ["Panier Garni", "Panier garni"], ["Plateau", "Plateau"], ["Corbeille", "Corbeille"]];
 const PRIX = ["10€", "20€"];
 
 let data = { products: [], stocks: {}, entrop: {}, reservations: {}, paniers: {}, pensebetes: {}, sauvegardes: {} };
@@ -235,7 +235,7 @@ function renderAgenda() {
         x.n += qtyOf(r); if (!r.done) x.reste += qtyOf(r);
       });
       const lignes = Object.entries(c).map(([k, x]) => {
-        const mot = /^Panier/.test(k) ? "panier" : /^Plateau/.test(k) ? "plateau" : "commande";
+        const mot = /^Panier/.test(k) ? "panier" : /^Plateau/.test(k) ? "plateau" : /^Corbeille/.test(k) ? "corbeille" : "commande";
         const reste = x.reste === x.n ? "" : x.reste ? `${x.reste} ${mot}${x.reste > 1 ? "s" : ""} restant${x.reste > 1 ? "s" : ""}` : "Tout est retiré";
         return `<span class="rc-l">${esc(`${x.n} × ${k}`)}${reste ? `<small>${esc(reste)}</small>` : ""}</span>`;
       }).join("");
