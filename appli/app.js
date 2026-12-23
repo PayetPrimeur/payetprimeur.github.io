@@ -10,7 +10,7 @@ if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 const auth = firebase.auth();
 let role = null; // "admin" ou "equipe", lu dans acces/<uid> (modifiable seulement depuis la console Firebase)
-const APP_V = "202612221516";
+const APP_V = "202612231825";
 // mise à jour automatique : si une version plus récente est en ligne, on recharge une fois
 (function checkVersion() {
   const run = () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => {
@@ -207,6 +207,9 @@ const typeLabel = r => (TYPES.find(t => t[0] === r.type) || [r.type, r.type])[1]
 const qtyOf = r => Math.max(1, parseInt(r && r.nb, 10) || 1);
 const qtyLabel = r => (qtyOf(r) > 1 ? qtyOf(r) + " × " : "") + typeLabel(r);
 function ordersOf(day) { return Object.entries(data.reservations).filter(([, r]) => r && r.date === day); }
+const lire = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
+const garder = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+let agBout = lire("agBout", "tout"), agTri = lire("agTri", "recent");
 function renderAgenda() {
   const y = monthStart.getFullYear(), m = monthStart.getMonth();
   const lab = monthStart.toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
@@ -224,11 +227,19 @@ function renderAgenda() {
       <span class="n">${j}</span><span class="c">${dots}</span></button>`;
   }
   $("week").innerHTML = w;
-  const res = ordersOf(selDate).sort((a, b) => (a[1].done === b[1].done ? 0 : a[1].done ? 1 : -1));
+  // filtre boutique + tri (retenus sur le téléphone) ; les commandes retirées restent en bas
+  const tri = agTri === "alpha" ? (a, b) => (a[1].client || "").localeCompare(b[1].client || "", "fr", { sensitivity: "base" })
+    : (a, b) => (a[0] < b[0] ? 1 : a[0] > b[0] ? -1 : 0); // clés Firebase : dans l'ordre d'ajout
+  const res = ordersOf(selDate).filter(([, r]) => agBout === "tout" || r.boutique === agBout)
+    .sort((a, b) => (a[1].done === b[1].done ? tri(a, b) : a[1].done ? 1 : -1));
+  const nbJour = ordersOf(selDate).length;
   const dd = parseDay(selDate).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
   let html = pbHtml() + `<div class="day-title"><h2>${dd.charAt(0).toUpperCase() + dd.slice(1)}</h2><span>${res.length} commande${res.length > 1 ? "s" : ""}</span></div>`;
+  if (nbJour) html += `<div class="ag-filtres">
+      <div class="seg ag-bout" role="group" aria-label="Boutique">${[["tout", "Toutes"], ...Object.entries(SITES)].map(([k, v]) => `<button type="button" data-agb="${k}" aria-pressed="${agBout === k}">${v}</button>`).join("")}</div>
+      <div class="seg ag-tri" role="group" aria-label="Trier">${[["recent", "Plus récentes"], ["alpha", "A → Z"]].map(([k, v]) => `<button type="button" data-agt="${k}" aria-pressed="${agTri === k}">${v}</button>`).join("")}</div></div>`;
   if (res.length) {
-    html += `<div class="recap">` + Object.keys(SITES).map(site => {
+    html += `<div class="recap${agBout === "tout" ? "" : " seul"}">` + Object.keys(SITES).filter(site => agBout === "tout" || site === agBout).map(site => {
       const c = {};
       res.filter(([, r]) => r.boutique === site).forEach(([, r]) => {
         const k = typeLabel(r).replace(/ €/g, "\u00a0€"), x = c[k] = c[k] || { n: 0, reste: 0 };
@@ -252,7 +263,7 @@ function renderAgenda() {
           <button type="button" data-edit="${esc(id)}" aria-label="Modifier la commande de ${esc(r.client || "")}">${icon.pen}</button>
         </div></div>`;
     }).join("");
-  } else html += `<p class="empty">Rien de prévu pour ce jour.</p>`;
+  } else html += `<p class="empty">${nbJour ? `Aucune commande pour ${SITES[agBout]} ce jour.` : "Rien de prévu pour ce jour."}</p>`;
   $("orders").innerHTML = html;
 }
 
@@ -707,6 +718,8 @@ document.addEventListener("click", e => {
   else if (ds.day) { selDate = ds.day; renderAgenda(); }
   else if (ds.done) { const r = data.reservations[ds.done]; db.ref("reservations/" + ds.done).update({ done: !(r && r.done) }); }
   else if (ds.edit) orderSheet(ds.edit);
+  else if (ds.agb) { agBout = ds.agb; garder("agBout", agBout); renderAgenda(); }
+  else if (ds.agt) { agTri = ds.agt; garder("agTri", agTri); renderAgenda(); }
   else if (ds.pbok) pbDone(ds.pbok);
   else if (ds.pbedit) pbSheet(ds.pbedit);
   else if (ds.nc) { newCat = ds.nc; renderAdmin(); }

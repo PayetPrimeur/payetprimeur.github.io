@@ -225,3 +225,11 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .jenai { height: 32px; padding: 0 12px; border-radius: 999px; border: 1.5px solid #e0701b; background: #fff1e3; color: #8e4409; font-weight: 800; font-size: 13px; }
 .don-step { justify-self: center; }
 .don-step output { min-width: 56px; font-size: 26px; }
+
+/* Commandes : filtre boutique + tri */
+.ag-filtres { display: grid; gap: 8px; }
+.ag-filtres .seg button { font-size: 15px; padding: 9px 6px; }
+.ag-bout button[data-agb="st-selve"][aria-pressed="true"] { color: var(--selve-ink); }
+.ag-bout button[data-agb="villenave"][aria-pressed="true"] { color: var(--ville-ink); }
+.recap.seul { grid-template-columns: 1fr; }
+.ag-bout { grid-template-columns: repeat(3, minmax(0, 1fr)); }
