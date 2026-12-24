@@ -6739,10 +6739,69 @@ null
 },
 "topinambours": {
 "nom": "Topinambours",
-"saison": "",
+"saison": "D'octobre à mars",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Velouté de topinambours"
+],
+"recette": {
+"origine": "Grand classique de la cuisine française",
+"titre": "Velouté de topinambours",
+"intro": "Un velouté d'hiver tout doux, au goût délicat d'artichaut et de noisette, que le topinambour doit à sa chair fine.",
+"prep": "20 min",
+"cuisson": "30 min",
+"pers": "4",
+"niveau": "Très facile",
+"ingredients": [
+[
+"800 g",
+"de topinambours",
+"Topinambours"
+],
+[
+"1",
+"poireau (le blanc)",
+"Poireaux"
+],
+[
+"1",
+"oignon jaune",
+"Oignon jaune"
+],
+[
+"30 g",
+"de beurre",
+null
+],
+[
+"1 l",
+"de bouillon de volaille",
+null
+],
+[
+"20 cl",
+"de crème liquide",
+null
+],
+[
+"",
+"Persil plat pour servir",
+"Persil"
+],
+[
+"",
+"Sel, poivre",
+null
+]
+],
+"etapes": [
+"Épluchez les topinambours à l'économe (ou brossez-les bien s'ils sont jeunes), puis coupez-les en morceaux. Émincez l'oignon et le blanc de poireau.",
+"Faites fondre le beurre dans une cocotte et faites suer l'oignon et le poireau 5 min à feu doux, sans coloration.",
+"Ajoutez les topinambours, versez le bouillon chaud, salez légèrement et laissez cuire 25 à 30 min à frémissement, jusqu'à ce qu'ils s'écrasent sous la pointe d'un couteau.",
+"Mixez finement, ajoutez la crème, rectifiez l'assaisonnement et poivrez. Servez bien chaud, parsemé de persil ciselé."
+],
+"conseil": "Choisissez des topinambours fermes, à la peau lisse et peu bosselés : ils s'épluchent bien plus facilement. Gardez-les dans le bac à légumes du réfrigérateur, dans un sac en papier : ils se conservent une à deux semaines."
+}
 }
 },
 "paniers": [
