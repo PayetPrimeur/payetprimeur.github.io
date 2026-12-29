@@ -450,6 +450,13 @@
 "actif": true
 },
 {
+"n": "Fruit passion jaune",
+"c": "Fruit",
+"id": "fruit-passion-jaune",
+"page": "fruit-passion-jaune",
+"actif": true
+},
+{
 "n": "Gingembre",
 "c": "Aromate",
 "id": "gingembre",
@@ -877,13 +884,6 @@
 "actif": true
 },
 {
-"n": "Pomme Canada",
-"c": "Fruit",
-"id": "pomme-canada",
-"page": "pomme-canada",
-"actif": true
-},
-{
 "n": "Pomme chantecler",
 "c": "Fruit",
 "id": "pomme",
@@ -903,13 +903,6 @@
 "id": "pomme-goldrush",
 "page": "pomme-goldrush",
 "actif": false
-},
-{
-"n": "Pomme granny",
-"c": "Fruit",
-"id": "pomme-granny",
-"page": "pomme-granny",
-"actif": true
 },
 {
 "n": "Pommes bio",
@@ -972,6 +965,13 @@
 "c": "Fruit",
 "id": "raisin",
 "page": "raisin",
+"actif": true
+},
+{
+"n": "Raisin sans pépins",
+"c": "Fruit",
+"id": "raisin-sans-pepins",
+"page": "raisin-sans-pepins",
 "actif": true
 },
 {
@@ -1056,6 +1056,13 @@
 "c": "Légume",
 "id": "topinambours",
 "page": "topinambours",
+"actif": true
+},
+{
+"n": "Kiwi Oscar 0,85€",
+"c": "Fruit",
+"id": "kiwi-oscar-0-85",
+"page": "kiwi-oscar-0-85",
 "actif": true
 }
 ],
@@ -6802,6 +6809,30 @@ null
 ],
 "conseil": "Choisissez des topinambours fermes, à la peau lisse et peu bosselés : ils s'épluchent bien plus facilement. Gardez-les dans le bac à légumes du réfrigérateur, dans un sac en papier : ils se conservent une à deux semaines."
 }
+},
+"fruit-passion-jaune": {
+"nom": "Fruit passion jaune",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
+},
+"raisin-sans-pepins": {
+"nom": "Raisin sans pépins",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
+},
+"kiwi-oscar-0-85": {
+"nom": "Kiwi Oscar 0,85€",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true,
+"type": "fruit"
 }
 },
 "paniers": [
