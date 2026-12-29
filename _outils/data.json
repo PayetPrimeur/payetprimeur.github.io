@@ -6812,27 +6812,30 @@ null
 },
 "fruit-passion-jaune": {
 "nom": "Fruit passion jaune",
-"saison": "",
+"saison": "Arrivages toute l'année",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "Le fruit de la passion jaune (maracuja) est mûr quand sa peau, d'un jaune franc, commence à se rider légèrement. Il doit paraître lourd dans la main et sentir bon le parfum exotique. Une peau encore parfaitement lisse indique un fruit un peu acide, qui gagnera à attendre quelques jours.",
+"conservation": "Laissez-le à température ambiante tant que sa peau est lisse : il mûrit en 3 à 5 jours. Une fois ridé, placez-le au réfrigérateur où il se garde encore une semaine. La pulpe se congèle très bien dans un petit bocal."
 },
 "raisin-sans-pepins": {
 "nom": "Raisin sans pépins",
-"saison": "",
+"saison": "Arrivages d'hiver, hémisphère sud",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "Choisissez des grappes aux grains bien fermes, charnus et solidement attachés à une rafle encore verte et souple. Les grains doivent être brillants, avec une fine pellicule blanche (la pruine), signe de fraîcheur. Goûtez-en un : il doit être sucré et croquant, car le raisin ne mûrit plus après la cueillette.",
+"conservation": "Rangez la grappe au réfrigérateur, dans le bac à légumes, sans la laver : elle se garde 5 à 7 jours. Rincez les grains juste avant de les manger et sortez-les un quart d'heure avant pour qu'ils retrouvent leur goût. Retirez au fur et à mesure les grains abîmés pour protéger les autres."
 },
 "kiwi-oscar-0-85": {
 "nom": "Kiwi Oscar 0,85€",
-"saison": "",
+"saison": "De novembre à avril",
 "photo": null,
 "historique": [],
-"aRevoir": true,
-"type": "fruit"
+"type": "fruit",
+"maturite": "Le kiwi Oscar est prêt quand il cède légèrement sous une pression du pouce, comme une pêche mûre, surtout près du pédoncule. S'il est encore dur, il sera acidulé : idéal pour ceux qui aiment le peps. Trop mou, il devient fade et farineux.",
+"conservation": "Encore ferme, il se garde 2 à 3 semaines au réfrigérateur. Pour le faire mûrir, laissez-le quelques jours à température ambiante, à côté d'une pomme ou d'une banane qui accélère la maturation. Une fois mûr, mangez-le dans les 3 à 5 jours en le gardant au frais."
 }
 },
 "paniers": [
