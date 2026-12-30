@@ -128,6 +128,60 @@
           ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 9999"
         }
       }
+    },
+    "nouveautes": {
+      ".read": "auth != null && root.child('acces').child(auth.uid).exists()",
+      "$id": {
+        ".write": "auth != null && root.child('acces').child(auth.uid).val() === 'admin'",
+        ".validate": "newData.hasChildren(['t', 'b', 'le'])",
+        "t": {
+          ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 1000"
+        },
+        "b": {
+          ".validate": "newData.val() === 'tout' || newData.val() === 'st-selve' || newData.val() === 'villenave'"
+        },
+        "le": {
+          ".validate": "newData.isString() && newData.val().length <= 40"
+        },
+        "notifie": {
+          ".validate": "newData.isBoolean()"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "nouveautesVues": {
+      ".read": "auth != null && root.child('acces').child(auth.uid).exists()",
+      "$id": {
+        "$role": {
+          ".write": "auth != null && root.child('acces').child(auth.uid).val() === $role",
+          ".validate": "newData.isString() && newData.val().length <= 40"
+        }
+      }
+    },
+    "push": {
+      "$k": {
+        ".write": "auth != null && root.child('acces').child(auth.uid).exists()",
+        ".validate": "newData.hasChildren(['sub'])",
+        "sub": {
+          ".validate": "newData.isString() && newData.val().length <= 3000"
+        },
+        "role": {
+          ".validate": "newData.isString() && newData.val().length <= 10"
+        },
+        "le": {
+          ".validate": "newData.isString() && newData.val().length <= 40"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "config": {
+      "vapidPublic": {
+        ".read": "auth != null && root.child('acces').child(auth.uid).exists()"
+      }
     }
   }
 }
