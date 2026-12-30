@@ -233,3 +233,24 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .ag-bout button[data-agb="villenave"][aria-pressed="true"] { color: var(--ville-ink); }
 .recap.seul { grid-template-columns: 1fr; }
 .ag-bout { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* Nouveautés du jour */
+.nv-band { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 12px 14px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+.nv-band span:last-child { display: grid; gap: 2px; min-width: 0; }
+.nv-band b { font-size: 15.5px; font-weight: 800; }
+.nv-band small { font-size: 13.5px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nv-ic { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 900; background: #efece4; color: var(--muted); }
+.nv-band.neuf { background: #fff1e3; border-color: #f6cfa9; }
+.nv-band.neuf b { color: #8e4409; }
+.nv-band.neuf .nv-ic { background: #e0701b; color: #fff; }
+.nv-item { display: grid; gap: 6px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.nv-item p { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.4; white-space: pre-wrap; overflow-wrap: anywhere; }
+.nv-head, .nv-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.nv-head small, .nv-foot small { font-size: 13px; color: var(--muted); font-weight: 600; }
+.nv-pour { font-size: 12.5px; font-weight: 800; padding: 2px 9px; border-radius: 999px; background: #efece4; color: var(--ink); }
+.nv-pour.b-st-selve { color: var(--selve-ink); } .nv-pour.b-villenave { color: var(--ville-ink); }
+.nv-del { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--muted); display: grid; place-items: center; }
+.nv-avant { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.nv-b { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#notif-btn { margin-top: 8px; }
+#notif-btn.ok { color: var(--selve-ink); }

@@ -1,0 +1,32 @@
+# Notifications « Nouveautés du jour » de l'appli Payet Primeur Pro.
+# Toutes les 5 minutes (GitHub peut décaler de quelques minutes), envoie aux téléphones abonnés
+# les nouveautés publiées depuis le compte admin. Voir _outils/notifier.py.
+name: Notifications nouveautés
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: notifications
+  cancel-in-progress: false
+
+jobs:
+  notifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: _outils
+
+      - name: Envoyer les nouveautés
+        env:
+          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          set -euo pipefail
+          pip install -q google-auth requests pywebpush py-vapid
+          T=$(python3 _outils/jeton_firebase.py)
+          echo "::add-mask::$T"
+          FB_AUTH="?access_token=$T" python3 _outils/notifier.py

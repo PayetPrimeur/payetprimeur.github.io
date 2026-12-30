@@ -9,13 +9,14 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://*.firebasedatabase.app https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://i.ibb.co; connect-src 'self' https://*.firebasedatabase.app wss://*.firebasedatabase.app https://*.googleapis.com https://payetprimeur.github.io; frame-src https://*.firebaseapp.com https://*.firebasedatabase.app; object-src 'none'; base-uri 'self'; form-action 'self'">
     <title>Payet Primeur Pro</title>
     <link rel="icon" type="image/png" href="https://i.ibb.co/CK46GbS2/515506195-18231841738288881-6877506158939999563-n.jpg">
+    <link rel="manifest" href="manifest.webmanifest">
     <link rel="apple-touch-icon" href="https://i.ibb.co/CK46GbS2/515506195-18231841738288881-6877506158939999563-n.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&display=swap">
-    <link rel="stylesheet" href="style.css?v=202612231825">
-    <link rel="stylesheet" href="qr.css?v=202612231825">
-    <link rel="stylesheet" href="stats.css?v=202612231825">
+    <link rel="stylesheet" href="style.css?v=202612300845">
+    <link rel="stylesheet" href="qr.css?v=202612300845">
+    <link rel="stylesheet" href="stats.css?v=202612300845">
     <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
     <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
     <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
@@ -85,8 +86,17 @@
             <div class="card-head"><h2>Mon compte</h2><span id="acct-role"></span></div>
             <p class="acct-email" id="acct-email"></p>
             <div class="two"><button type="button" class="btn wide" id="pw-btn">Changer le mot de passe</button><button type="button" class="btn wide" id="logout-btn">Se déconnecter</button></div>
+            <button type="button" class="btn wide" id="notif-btn">Activer les notifications</button>
         </section>
         <div class="admin-only">
+        <section class="card nv-pub">
+            <div class="card-head"><h2>Publier une nouveauté</h2><span>notifiée à l'équipe</span></div>
+            <label class="field">Message<textarea id="nv-t" rows="3" maxlength="1000" placeholder="Ex : arrivage de mangues avion, très mûres, à mettre en avant ce matin"></textarea></label>
+            <div class="field">Pour<div class="seg nv-b" id="nv-b" role="group" aria-label="Boutique concernée">
+                <button type="button" data-nvb="tout" aria-pressed="true">Les deux</button><button type="button" data-nvb="st-selve" aria-pressed="false">St Selve</button><button type="button" data-nvb="villenave" aria-pressed="false">Villenave</button></div></div>
+            <p class="err" id="nv-err" role="alert"></p>
+            <button type="button" class="btn main wide" id="nv-pub">Publier</button>
+        </section>
         <div class="tiles">
             <button type="button" class="tile-main" id="qr-btn">
                 <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3z"/><path d="M20 14v7"/><path d="M14 20h3"/></svg></span>
@@ -153,10 +163,10 @@
     </button>
 </div></nav>
 
-<script src="app.js?v=202612231825"></script>
-<script src="qr-liens.js?v=202612231825"></script>
-<script src="qr.js?v=202612231825"></script>
-<script src="stats.js?v=202612231825"></script>
-<script src="liste.js?v=202612231825"></script>
+<script src="app.js?v=202612300845"></script>
+<script src="qr-liens.js?v=202612300845"></script>
+<script src="qr.js?v=202612300845"></script>
+<script src="stats.js?v=202612300845"></script>
+<script src="liste.js?v=202612300845"></script>
 </body>
 </html>

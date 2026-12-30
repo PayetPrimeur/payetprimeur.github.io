@@ -10,7 +10,7 @@ if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
 const db = firebase.database();
 const auth = firebase.auth();
 let role = null; // "admin" ou "equipe", lu dans acces/<uid> (modifiable seulement depuis la console Firebase)
-const APP_V = "202612231825";
+const APP_V = "202612300845";
 // mise à jour automatique : si une version plus récente est en ligne, on recharge une fois
 (function checkVersion() {
   const run = () => fetch("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => {
@@ -43,7 +43,7 @@ const CAT_LABEL = { "Fruit": "Fruits", "Légume": "Légumes", "Aromate": "Aromat
 const TYPES = [["Retrait libre", "Libre"], ["Panier", "Panier"], ["Panier Garni", "Panier garni"], ["Plateau", "Plateau"], ["Corbeille", "Corbeille"]];
 const PRIX = ["10€", "20€"];
 
-let data = { products: [], stocks: {}, entrop: {}, reservations: {}, paniers: {}, pensebetes: {}, sauvegardes: {} };
+let data = { products: [], stocks: {}, entrop: {}, nouveautes: {}, nouveautesVues: {}, reservations: {}, paniers: {}, pensebetes: {}, sauvegardes: {} };
 let view = "stock", curSite = "st-selve", curCat = "Tout", query = "";
 let selDate = isoDay(new Date()), monthStart = monthOf(new Date());
 let showAllBackups = false, newCat = "Fruit";
@@ -72,7 +72,7 @@ function toast(t) {
 
 /* ---------- données ---------- */
 // chaque partie de la base est écoutée séparément ; les sauvegardes ne sont chargées qu'à l'ouverture de l'admin
-const NODES = ["products", "stocks", "entrop", "reservations", "paniers", "categories", "pensebetes"], loaded = {};
+const NODES = ["products", "stocks", "entrop", "reservations", "paniers", "categories", "pensebetes", "nouveautes", "nouveautesVues"], loaded = {};
 function startData() { NODES.forEach(k => db.ref(k).on("value", snap => {
   const v = snap.val();
   if (k === "products") {
@@ -174,7 +174,7 @@ function renderStock() {
         <button type="button" class="plus" data-step="1" data-n="${esc(p.n)}" aria-label="Ajouter un ${esc(p.n)}">${icon.plus}</button></div></div>`;
     }).join("");
   }
-  $("stock-list").innerHTML = (html ? echangesHtml() : "") + html || `<p class="empty">${q ? "Aucun produit ne correspond à la recherche." : "Aucun produit."}</p>`;
+  $("stock-list").innerHTML = nvBand() + (html ? echangesHtml() : "") + html || `<p class="empty">${q ? "Aucun produit ne correspond à la recherche." : "Aucun produit."}</p>`;
 }
 function updQty(n, v) {
   const s = Object.assign({ "st-selve": 0, "villenave": 0 }, data.stocks[n] || {});
@@ -234,7 +234,7 @@ function renderAgenda() {
     .sort((a, b) => (a[1].done === b[1].done ? tri(a, b) : a[1].done ? 1 : -1));
   const nbJour = ordersOf(selDate).length;
   const dd = parseDay(selDate).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
-  let html = pbHtml() + `<div class="day-title"><h2>${dd.charAt(0).toUpperCase() + dd.slice(1)}</h2><span>${res.length} commande${res.length > 1 ? "s" : ""}</span></div>`;
+  let html = nvBand() + pbHtml() + `<div class="day-title"><h2>${dd.charAt(0).toUpperCase() + dd.slice(1)}</h2><span>${res.length} commande${res.length > 1 ? "s" : ""}</span></div>`;
   if (nbJour) html += `<div class="ag-filtres">
       <div class="seg ag-bout" role="group" aria-label="Boutique">${[["tout", "Toutes"], ...Object.entries(SITES)].map(([k, v]) => `<button type="button" data-agb="${k}" aria-pressed="${agBout === k}">${v}</button>`).join("")}</div>
       <div class="seg ag-tri" role="group" aria-label="Trier">${[["recent", "Plus récentes"], ["alpha", "A → Z"]].map(([k, v]) => `<button type="button" data-agt="${k}" aria-pressed="${agTri === k}">${v}</button>`).join("")}</div></div>`;
@@ -265,6 +265,81 @@ function renderAgenda() {
     }).join("");
   } else html += `<p class="empty">${nbJour ? `Aucune commande pour ${SITES[agBout]} ce jour.` : "Rien de prévu pour ce jour."}</p>`;
   $("orders").innerHTML = html;
+}
+
+/* ---------- nouveautés du jour ----------
+   nouveautes/<id> : {t, b (tout|st-selve|villenave), le}, publiées depuis le compte admin.
+   nouveautesVues/<id>/<rôle> : quand l'équipe ou l'admin l'a ouverte. Un envoi GitHub toutes les 5 min
+   envoie la notification aux téléphones abonnés (push/<id>) et efface ce qui a plus de 7 jours. */
+const nvLues = () => { try { return JSON.parse(localStorage.getItem("nvLues") || "[]"); } catch (e) { return []; } };
+const nvList = () => Object.entries(data.nouveautes || {}).filter(([, n]) => n && n.t).sort((a, b) => String(b[1].le || "").localeCompare(String(a[1].le || "")));
+const nvDuJour = () => nvList().filter(([, n]) => isoDay(new Date(n.le)) === isoDay(new Date()));
+const NV_POUR = { tout: "Les deux boutiques", "st-selve": "St Selve", villenave: "Villenave" };
+function nvBand() {
+  const l = nvDuJour(); if (!l.length) return "";
+  const lues = nvLues(), nonLues = l.filter(([id]) => !lues.includes(id)).length;
+  return `<button type="button" class="nv-band${nonLues ? " neuf" : ""}" data-nv="1"><span class="nv-ic" aria-hidden="true">!</span>
+    <span><b>${nonLues ? `${nonLues} nouveauté${nonLues > 1 ? "s" : ""} à lire` : `Nouveautés du jour (${l.length})`}</b><small>${esc(l[0][1].t.slice(0, 70))}${l[0][1].t.length > 70 ? "…" : ""}</small></span></button>`;
+}
+let nvSh = null;
+function nvSheet() {
+  const l = nvList(), auj = isoDay(new Date()), heure = d => new Date(d).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" }).replace(":", " h ");
+  const ligne = ([id, n]) => {
+    const vu = (data.nouveautesVues[id] || {}).equipe, jour = isoDay(new Date(n.le));
+    return `<div class="nv-item"><div class="nv-head"><span class="nv-pour b-${esc(n.b || "tout")}">${NV_POUR[n.b] || NV_POUR.tout}</span>
+        <small>${jour === auj ? "Aujourd'hui" : new Date(n.le).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })} à ${heure(n.le)}</small></div>
+      <p>${esc(n.t)}</p>
+      ${role === "admin" ? `<div class="nv-foot"><small>${vu ? `Vu par l'équipe à ${heure(vu)}` : "Pas encore vu par l'équipe"}</small><button type="button" class="nv-del" data-nvdel="${esc(id)}" aria-label="Supprimer cette nouveauté">${icon.trash}</button></div>` : ""}</div>`;
+  };
+  const jour = l.filter(([, n]) => isoDay(new Date(n.le)) === auj), avant = l.filter(([, n]) => isoDay(new Date(n.le)) !== auj);
+  try { if (nvSh) nvSh.close(); } catch (e) {}
+  nvSh = openSheet("Nouveautés", (jour.length ? jour.map(ligne).join("") : `<p class="hint">Rien de nouveau aujourd'hui.</p>`)
+    + (avant.length ? `<h3 class="nv-avant">Les 7 derniers jours</h3>` + avant.map(ligne).join("") : ""));
+  // tout est lu : sur ce téléphone, et « vu » pour le patron
+  try { localStorage.setItem("nvLues", JSON.stringify(l.map(([id]) => id))); } catch (e) {}
+  jour.forEach(([id]) => { if (!(data.nouveautesVues[id] || {})[role]) db.ref(`nouveautesVues/${id}/${role}`).set(new Date().toISOString()); });
+  renderAll();
+}
+let nvPour = "tout";
+function nvPublier() {
+  const t = $("nv-t").value.trim();
+  if (!t) { $("nv-err").textContent = "Écrivez la nouveauté."; $("nv-t").focus(); return; }
+  $("nv-err").textContent = "";
+  db.ref("nouveautes").push({ t, b: nvPour, le: new Date().toISOString() })
+    .then(() => { $("nv-t").value = ""; toast("Publié : l'équipe sera prévenue dans les minutes qui viennent"); })
+    .catch(() => { $("nv-err").textContent = "La publication n'a pas marché. Réessayez."; });
+}
+function nvSupprimer(id) { db.ref("nouveautes/" + id).remove(); db.ref("nouveautesVues/" + id).remove(); toast("Nouveauté supprimée"); setTimeout(nvSheet, 50); }
+
+/* notifications : l'appli doit être sur l'écran d'accueil sur iPhone (iOS 16.4 et plus) */
+const estIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const autonome = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const pushOK = () => "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+function majNotifBtn() {
+  const b = $("notif-btn"); if (!b) return;
+  const on = pushOK() && Notification.permission === "granted" && lire("notifOn", "") === "1";
+  b.textContent = on ? "Notifications activées ✓" : "Activer les notifications"; b.classList.toggle("ok", on);
+}
+const b64u = s => { const p = "=".repeat((4 - s.length % 4) % 4), r = atob((s + p).replace(/-/g, "+").replace(/_/g, "/")); return Uint8Array.from(r, c => c.charCodeAt(0)); };
+async function activerNotifs() {
+  if (!pushOK()) {
+    return openSheet("Notifications", estIOS && !autonome
+      ? `<p class="hint">Sur iPhone, les notifications marchent seulement depuis l'icône de l'appli :</p>
+         <ol class="hint"><li>Dans Safari, touchez le bouton Partager.</li><li>Choisissez « Sur l'écran d'accueil ».</li><li>Ouvrez l'appli depuis cette icône, puis revenez ici.</li></ol>`
+      : `<p class="hint">Ce téléphone ou ce navigateur ne permet pas les notifications. Mettez-le à jour, ou utilisez Chrome sur Android.</p>`);
+  }
+  try {
+    const perm = await Notification.requestPermission();
+    if (perm !== "granted") return toast("Notifications refusées : vous pourrez les autoriser dans les réglages du téléphone");
+    const reg = await navigator.serviceWorker.register("sw.js");
+    const cle = (await db.ref("config/vapidPublic").once("value")).val();
+    if (!cle) return toast("Les notifications se préparent : réessayez dans une dizaine de minutes");
+    const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64u(cle) });
+    const json = JSON.stringify(sub), h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(sub.endpoint));
+    const id = Array.from(new Uint8Array(h)).slice(0, 16).map(x => x.toString(16).padStart(2, "0")).join("");
+    await db.ref("push/" + id).set({ sub: json, role, le: new Date().toISOString() });
+    garder("notifOn", "1"); majNotifBtn(); toast("Notifications activées sur ce téléphone");
+  } catch (e) { toast("Les notifications n'ont pas pu être activées"); }
 }
 
 /* ---------- pense-bête ----------
@@ -720,6 +795,9 @@ document.addEventListener("click", e => {
   else if (ds.edit) orderSheet(ds.edit);
   else if (ds.agb) { agBout = ds.agb; garder("agBout", agBout); renderAgenda(); }
   else if (ds.agt) { agTri = ds.agt; garder("agTri", agTri); renderAgenda(); }
+  else if (ds.nv) nvSheet();
+  else if (ds.nvdel) nvSupprimer(ds.nvdel);
+  else if (ds.nvb) { nvPour = ds.nvb; document.querySelectorAll("#nv-b button").forEach(x => x.setAttribute("aria-pressed", x.dataset.nvb === nvPour)); }
   else if (ds.pbok) pbDone(ds.pbok);
   else if (ds.pbedit) pbSheet(ds.pbedit);
   else if (ds.nc) { newCat = ds.nc; renderAdmin(); }
@@ -741,6 +819,10 @@ $("pdf-btn-2").onclick = () => generatePDF();
 $("reset-btn").onclick = resetStocks;
 $("qr-btn").onclick = () => role === "admin" && window.openQrPanel && openQrPanel();
 $("pw-btn").onclick = changePassword;
+$("notif-btn").onclick = activerNotifs;
+$("nv-pub").onclick = nvPublier;
+majNotifBtn();
+if (pushOK() && Notification.permission === "granted") navigator.serviceWorker.register("sw.js").catch(() => {});
 $("logout-btn").onclick = logout;
 $("liste-btn").onclick = () => { if (role !== "admin") return; watchBackups(); window.LISTE && LISTE.open(); };
 $("stats-btn").onclick = () => { if (role !== "admin") return; watchBackups(); window.STATS && STATS.open(); };
