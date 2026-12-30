@@ -289,13 +289,6 @@
 "actif": true
 },
 {
-"n": "Clémentine corse 12kg",
-"c": "Fruit",
-"id": "clementine-corse-12kg",
-"page": "clementine-corse-12kg",
-"actif": true
-},
-{
 "n": "Clémentine Espagne",
 "c": "Fruit",
 "id": "clementine-espagne",
@@ -618,6 +611,13 @@
 "actif": true
 },
 {
+"n": "Mandarine Orri",
+"c": "Fruit",
+"id": "mandarine-orri",
+"page": "mandarine-orri",
+"actif": true
+},
+{
 "n": "Mangue avion",
 "c": "Fruit",
 "id": "mangue-avion",
@@ -800,10 +800,10 @@
 "actif": true
 },
 {
-"n": "Pdt chérie 2kg",
+"n": "Pdt cherie",
 "c": "Légume",
-"id": "pomme-de-terre",
-"page": "pomme-de-terre",
+"id": "pdt-cherie",
+"page": "pdt-cherie",
 "actif": true
 },
 {
@@ -6836,6 +6836,13 @@ null
 "type": "fruit",
 "maturite": "Le kiwi Oscar est prêt quand il cède légèrement sous une pression du pouce, comme une pêche mûre, surtout près du pédoncule. S'il est encore dur, il sera acidulé : idéal pour ceux qui aiment le peps. Trop mou, il devient fade et farineux.",
 "conservation": "Encore ferme, il se garde 2 à 3 semaines au réfrigérateur. Pour le faire mûrir, laissez-le quelques jours à température ambiante, à côté d'une pomme ou d'une banane qui accélère la maturation. Une fois mûr, mangez-le dans les 3 à 5 jours en le gardant au frais."
+},
+"pdt-cherie": {
+"nom": "Pdt cherie",
+"saison": "",
+"photo": null,
+"historique": [],
+"aRevoir": true
 }
 },
 "paniers": [
