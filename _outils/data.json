@@ -576,6 +576,13 @@
 "actif": true
 },
 {
+"n": "Kiwi Oscar 0,85€",
+"c": "Fruit",
+"id": "kiwi-oscar-0-85",
+"page": "kiwi-oscar-0-85",
+"actif": true
+},
+{
 "n": "Kiwi vert",
 "c": "Fruit",
 "id": "kiwi-vert",
@@ -1056,13 +1063,6 @@
 "c": "Légume",
 "id": "topinambours",
 "page": "topinambours",
-"actif": true
-},
-{
-"n": "Kiwi Oscar 0,85€",
-"c": "Fruit",
-"id": "kiwi-oscar-0-85",
-"page": "kiwi-oscar-0-85",
 "actif": true
 }
 ],
