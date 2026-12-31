@@ -6839,10 +6839,59 @@ null
 },
 "pdt-cherie": {
 "nom": "Pdt cherie",
-"saison": "",
+"saison": "De juin à mars",
 "photo": null,
-"historique": [],
-"aRevoir": true
+"historique": [
+"Pommes de terre sarladaises"
+],
+"recette": {
+"origine": "Spécialité du Périgord (Sud-Ouest)",
+"titre": "Pommes de terre sarladaises",
+"intro": "Le grand classique du Périgord : des pommes de terre rissolées à la graisse de canard, finies à l'ail et au persil. La Chérie, à chair ferme et peau rose, garde une belle tenue et dore sans se défaire.",
+"prep": "15 min",
+"cuisson": "30 min",
+"pers": "4",
+"niveau": "Facile",
+"ingredients": [
+[
+"1 kg",
+"pommes de terre Chérie",
+"Pdt cherie"
+],
+[
+"3 c. à soupe",
+"graisse de canard",
+null
+],
+[
+"3 gousses",
+"ail violet",
+"Ail violet"
+],
+[
+"1 petit bouquet",
+"persil plat",
+"Persil"
+],
+[
+"",
+"sel",
+null
+],
+[
+"",
+"poivre",
+null
+]
+],
+"etapes": [
+"Épluchez les pommes de terre (ou gardez la peau, fine chez la Chérie, après un bon brossage), puis coupez-les en rondelles d'environ 3 mm. Rincez-les et séchez-les soigneusement dans un torchon.",
+"Faites fondre la graisse de canard dans une grande poêle, idéalement en fonte. Ajoutez les rondelles et faites-les dorer 10 minutes à feu vif en les retournant régulièrement.",
+"Baissez le feu, couvrez et laissez cuire 15 minutes en remuant de temps en temps, jusqu'à ce qu'elles soient tendres à cœur.",
+"Pendant ce temps, hachez finement l'ail et le persil ensemble. Retirez le couvercle, remettez à feu vif 5 minutes pour bien rissoler, puis ajoutez la persillade hors du feu. Salez, poivrez et servez aussitôt, par exemple avec un magret ou un confit."
+],
+"conseil": "Choisissez des Chérie bien fermes, à la peau rose lisse et sans germe ni tache verte. Gardez-les au frais, dans l'obscurité et dans un sac en papier ou en toile : elles se conservent ainsi deux à trois semaines."
+}
 }
 },
 "paniers": [
